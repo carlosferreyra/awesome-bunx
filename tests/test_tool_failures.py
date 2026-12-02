@@ -14,7 +14,7 @@ SCRIPT = ['run', str(ROOT / 'scripts/test_clients.ts')]
 
 
 class ToolFailureTests(unittest.TestCase):
-    def probe(self, behavior):
+    def probe(self, behavior, package="fixture"):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)
             for name in ['uv', 'bun']:
@@ -27,7 +27,7 @@ class ToolFailureTests(unittest.TestCase):
                 binary.chmod(0o755)
             report = root / 'report.json'
             result = subprocess.run([RUNNER, *SCRIPT, '--tools',
-                json.dumps([{'package': 'fixture', 'execs': ['fixture']}]), '--output', str(report)],
+                json.dumps([{'package': package, 'execs': [package]}]), '--output', str(report)],
                 cwd=root, env=dict(os.environ, PATH=str(root) + os.pathsep + os.environ['PATH']),
                 capture_output=True, text=True)
             return result, json.loads(report.read_text()) if report.exists() else []
@@ -43,6 +43,21 @@ class ToolFailureTests(unittest.TestCase):
         result, report = self.probe('echo "Usage: fixture"\nexit 1\n')
         self.assertEqual(result.returncode, 1)
         self.assertIn('Usage: fixture', report[0]['details'])
+
+    def test_sass_and_sst_use_successful_version_probes(self):
+        for package, argument in [('sass', '--version'), ('sst', 'version')]:
+            with self.subTest(package=package):
+                result, report = self.probe(
+                    f'if [ "$4" = "{argument}" ]; then echo version; exit 0; fi\nexit 64\n',
+                    package=package)
+                self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
+                self.assertEqual(report, [])
+
+    def test_failed_version_probe_is_still_a_failure(self):
+        result, report = self.probe('echo "version probe failed" >&2\nexit 1\n', package='sass')
+        self.assertEqual(result.returncode, 1)
+        self.assertFalse(report[0]['success'])
+        self.assertIn('version probe failed', report[0]['details'])
 
     def test_cross_env_style_no_argument_fallback_still_works(self):
         result, report = self.probe('case "$*" in *--help*) echo "spawn --help ENOENT" >&2; exit 1;; esac\nexit 0\n')

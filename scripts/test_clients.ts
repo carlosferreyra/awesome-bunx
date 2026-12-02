@@ -65,14 +65,16 @@ function ranSuccessfully(result: RunResult): boolean {
 }
 
 function testTool(pkg: string, execName: string): { success: boolean; failureType: string; details: string } {
-	const attempt1 = run('bunx', ['--package', pkg, execName, '--help']);
+	// These CLIs return nonzero for --help; use their successful version probes.
+	const probeArg = pkg === 'sass' ? '--version' : pkg === 'sst' ? 'version' : '--help';
+	const attempt1 = run('bunx', ['--package', pkg, execName, probeArg]);
 	if (ranSuccessfully(attempt1)) return { success: true, failureType: '', details: '' };
 
 	const out1 = attempt1.stdout + attempt1.stderr;
-	let details = `bunx --package ${pkg} ${execName} --help\n${out1}\n`;
+	let details = `bunx --package ${pkg} ${execName} ${probeArg}\n${out1}\n`;
 
 	if (NETWORK_PATTERNS.test(out1)) {
-		const retry = run('bunx', ['--package', pkg, execName, '--help']);
+		const retry = run('bunx', ['--package', pkg, execName, probeArg]);
 		details += `Retry\n${retry.stdout}${retry.stderr}\n`;
 		if (ranSuccessfully(retry)) return { success: true, failureType: '', details: '' };
 		return { success: false, failureType: 'network', details };
@@ -87,8 +89,8 @@ function testTool(pkg: string, execName: string): { success: boolean; failureTyp
 		if (noArgs.exitCode === 0) return { success: true, failureType: '', details: '' };
 	}
 
-	const attempt2 = run('bunx', [pkg, '--help']);
-	details += `bunx ${pkg} --help\n${attempt2.stdout}${attempt2.stderr}\n`;
+	const attempt2 = run('bunx', [pkg, probeArg]);
+	details += `bunx ${pkg} ${probeArg}\n${attempt2.stdout}${attempt2.stderr}\n`;
 	if (ranSuccessfully(attempt2)) return { success: true, failureType: '', details: '' };
 
 	const combinedOut = attempt1.stdout + attempt2.stdout;
