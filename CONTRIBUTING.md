@@ -214,7 +214,6 @@ bun run scripts/readme.ts --check
 
 # Test maintenance scripts without installing catalog tools
 bun test
-python3 -m unittest discover -s tests -v
 ```
 
 Release sync runs every Monday at 06:00 UTC or manually on `main`. It validates the catalog,

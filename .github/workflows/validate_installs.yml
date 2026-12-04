@@ -78,7 +78,7 @@ jobs:
           JOB_STATUS: ${{ job.status }}
           CATALOG_STATUS: ${{ steps.catalog.outcome }}
           INSTALLS_STATUS: ${{ steps.installs.outcome }}
-        run: python3 scripts/actions_summary.py installs
+        run: bun run scripts/actions_summary.ts installs
 
       - name: Upload failure details
         if: failure()

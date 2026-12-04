@@ -62,7 +62,7 @@ jobs:
       - name: Test maintenance scripts
         id: tests
         run: |
-          { bun test && python3 -m unittest discover -s tests -v; } 2>&1 | tee tests.log
+          { bun test; } 2>&1 | tee tests.log
 
       - name: Check README freshness
         id: readme
@@ -76,7 +76,7 @@ jobs:
           CATALOG_STATUS: ${{ steps.catalog.outcome }}
           TESTS_STATUS: ${{ steps.tests.outcome }}
           README_STATUS: ${{ steps.readme.outcome }}
-        run: python3 scripts/actions_summary.py catalog
+        run: bun run scripts/actions_summary.ts catalog
 
       - name: Upload failure details
         if: failure()
