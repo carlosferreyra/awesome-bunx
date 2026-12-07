@@ -40,3 +40,17 @@ test.each([
 	expect(result.exitCode, output).toBe(17);
 	expect(output).toContain('permission denied');
 });
+
+test.each([
+	['success', 'success', 0],
+	['failure', 'success', 1],
+	['success', 'failure', 1],
+	['cancelled', 'success', 1],
+	['success', 'skipped', 1],
+])('required merge gate with catalog %s and installs %s', (catalog, installs, exit) => {
+	const result = Bun.spawnSync([bash, '-eo', 'pipefail', '-c',
+		stepBody('ci.yml', 'Require both validation jobs to pass')], {
+		env: { ...process.env, CATALOG_RESULT: catalog, INSTALLS_RESULT: installs },
+	});
+	expect(result.exitCode).toBe(exit);
+});
