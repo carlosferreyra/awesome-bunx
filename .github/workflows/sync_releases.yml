@@ -1,6 +1,8 @@
-name: Preview npm Release Metadata
+name: Sync npm Release Metadata
 
 on:
+  schedule:
+    - cron: '0 6 * * 1'
   workflow_dispatch:
 
 permissions:
@@ -61,7 +63,7 @@ jobs:
         if: steps.patch.outputs.changed == 'true'
         uses: actions/upload-artifact@v7
         with:
-          name: preview-metadata
+          name: validated-metadata
           path: ${{ runner.temp }}/metadata.patch
           retention-days: 1
 
@@ -76,3 +78,71 @@ jobs:
             README.md
           retention-days: 14
           if-no-files-found: ignore
+
+  publish:
+    needs: generate
+    if: needs.generate.outputs.changed == 'true' || github.event_name == 'workflow_dispatch'
+    environment: npm-sync-publish
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Mint a token for awesome-bunx
+        id: app
+        uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc # v3.4.0
+        with:
+          client-id: ${{ vars.NPM_SYNC_APP_CLIENT_ID }}
+          private-key: ${{ secrets.NPM_SYNC_APP_PRIVATE_KEY }}
+          repositories: awesome-bunx
+          permission-contents: write
+          permission-pull-requests: write
+
+      - name: Verify the App token and required check
+        env:
+          GH_TOKEN: ${{ steps.app.outputs.token }}
+        run: |
+          gh api installation/repositories |
+            jq -e --arg repo "$GITHUB_REPOSITORY" '[.repositories[].full_name] == [$repo]'
+          gh api "repos/$GITHUB_REPOSITORY/rules/branches/main" | jq -e '
+            any(.[]; .type == "required_status_checks" and
+              any(.parameters.required_status_checks[]; .context == "Required catalog checks"))'
+
+      - name: Checkout the validated base
+        if: needs.generate.outputs.changed == 'true'
+        uses: actions/checkout@v7
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+
+      - name: Download the validated patch
+        if: needs.generate.outputs.changed == 'true'
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: validated-metadata
+          path: ${{ runner.temp }}/validated-metadata
+
+      - name: Apply the validated patch
+        if: needs.generate.outputs.changed == 'true'
+        run: git apply --include=tools.json --include=README.md "$RUNNER_TEMP/validated-metadata/metadata.patch"
+
+      - name: Open or update the metadata PR
+        id: pr
+        if: needs.generate.outputs.changed == 'true'
+        uses: peter-evans/create-pull-request@5f6978faf089d4d20b00c7766989d076bb2fc7f1 # v8.1.1
+        with:
+          token: ${{ steps.app.outputs.token }}
+          base: main
+          branch: chore/sync-npm-release-metadata
+          title: 'chore(tools): sync latest npm release metadata'
+          commit-message: 'chore(tools): sync latest npm release metadata'
+          body: 'Automated npm release metadata sync.'
+          add-paths: |
+            README.md
+            tools.json
+
+      - name: Enable squash auto-merge
+        if: steps.pr.outputs.pull-request-number != '' && steps.pr.outputs.pull-request-operation != 'closed'
+        env:
+          GH_TOKEN: ${{ steps.app.outputs.token }}
+          PR: ${{ steps.pr.outputs.pull-request-number }}
+          SHA: ${{ steps.pr.outputs.pull-request-head-sha }}
+        run: gh pr merge "$PR" --repo "$GITHUB_REPOSITORY" --auto --squash --match-head-commit "$SHA"
