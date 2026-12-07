@@ -107,10 +107,10 @@ test('partial registry failure preserves old metadata and blocks workflow public
 		git(root, '-c', 'user.name=Test', '-c', 'user.email=test@example.com', 'commit', '-m', 'baseline');
 		const before = git(root, 'rev-parse', 'HEAD');
 		const commands = ['Validate catalog before sync', 'Fetch latest release info from npm',
-			'Validate updated catalog', 'Generate and check README', 'Commit and push metadata changes'];
+			'Validate updated catalog', 'Generate and check README', 'Prepare the validated metadata patch'];
 		const child = Bun.spawn(['bash', '-eo', 'pipefail', '-c', commands.map(step).join('\n')],
 			{ cwd: root, stdout: 'pipe', stderr: 'pipe',
-				env: { ...process.env, GITHUB_OUTPUT: join(root, 'output') } });
+				env: { ...process.env, GITHUB_OUTPUT: join(root, 'output'), RUNNER_TEMP: root } });
 		const [out, err, code] = await Promise.all([
 			new Response(child.stdout).text(), new Response(child.stderr).text(), child.exited]);
 		expect(code, out + err).toBe(1);
@@ -122,58 +122,49 @@ test('partial registry failure preserves old metadata and blocks workflow public
 		expect(tools.ignored).toEqual({ ...tool, npm: false });
 		expect(readFileSync(join(root, 'README.md'), 'utf8')).toBe('baseline README\n');
 		expect(git(root, 'rev-parse', 'HEAD')).toBe(before);
+		expect(await Bun.file(join(root, 'metadata.patch')).exists()).toBe(false);
 	} finally {
 		server.stop(true);
 	}
 });
 
-function publishingFixture() {
+function patchFixture() {
 	const root = temporary();
-	const remote = join(root, 'remote.git');
-	const checkout = join(root, 'checkout');
-	mkdirSync(checkout);
-	git(root, 'init', '--bare', remote);
-	git(checkout, 'init', '-b', 'main');
-	git(checkout, 'config', 'user.name', 'Test');
-	git(checkout, 'config', 'user.email', 'test@example.com');
-	for (const file of ['tools.json', 'README.md', 'unrelated.txt']) writeFileSync(join(checkout, file), 'baseline\n');
-	git(checkout, 'add', '.');
-	git(checkout, 'commit', '-m', 'baseline');
-	git(checkout, 'remote', 'add', 'origin', remote);
-	git(checkout, 'push', '-u', 'origin', 'main');
+	git(root, 'init', '-b', 'main');
+	for (const file of ['tools.json', 'README.md', 'unrelated.txt']) writeFileSync(join(root, file), 'baseline\n');
+	git(root, 'add', '.');
+	git(root, '-c', 'user.name=Test', '-c', 'user.email=test@example.com', 'commit', '-m', 'baseline');
 	const output = join(root, 'output');
-	return { root, remote, checkout, output, publish: () => run(checkout,
-		['bash', '-eo', 'pipefail', '-c', step('Commit and push metadata changes')], { GITHUB_OUTPUT: output }) };
+	const patch = join(root, 'metadata.patch');
+	return { root, output, patch, generate: () => run(root,
+		['bash', '-eo', 'pipefail', '-c', step('Prepare the validated metadata patch')],
+		{ GITHUB_OUTPUT: output, RUNNER_TEMP: root }) };
 }
 
-test('unchanged sync creates no commit', () => {
-	const { checkout, output, publish } = publishingFixture();
-	const before = git(checkout, 'rev-parse', 'HEAD');
-	expect(publish().code).toBe(0);
-	expect(git(checkout, 'rev-parse', 'HEAD')).toBe(before);
-	expect(readFileSync(output, 'utf8')).toBe('changed=false\n');
+test('unchanged sync creates no patch to publish', async () => {
+	const { root, output, patch, generate } = patchFixture();
+	const before = git(root, 'rev-parse', 'HEAD');
+	expect(generate().code).toBe(0);
+	expect(readFileSync(patch, 'utf8')).toBe('');
+	expect(await Bun.file(output).exists()).toBe(false);
+	expect(git(root, 'rev-parse', 'HEAD')).toBe(before);
 });
 
-test('publication commits only metadata and README, leaving unrelated edits alone', () => {
-	const { remote, checkout, output, publish } = publishingFixture();
-	for (const file of ['tools.json', 'README.md', 'unrelated.txt']) writeFileSync(join(checkout, file), 'changed\n');
-	expect(publish().code).toBe(0);
-	expect(git(checkout, 'diff-tree', '--no-commit-id', '--name-only', '-r', 'HEAD').split('\n'))
-		.toEqual(['README.md', 'tools.json']);
-	expect(git(checkout, 'status', '--porcelain')).toBe('M unrelated.txt');
-	expect(git(checkout, '--git-dir', remote, 'rev-parse', 'main')).toBe(git(checkout, 'rev-parse', 'HEAD'));
+test('generation exports only metadata and README without committing', () => {
+	const { root, output, patch, generate } = patchFixture();
+	const before = git(root, 'rev-parse', 'HEAD');
+	for (const file of ['tools.json', 'README.md', 'unrelated.txt']) writeFileSync(join(root, file), 'changed\n');
+	expect(generate().code).toBe(0);
+	const summary = git(root, 'apply', '--numstat', patch);
+	expect(summary.split('\n').map((line) => line.split('\t').at(-1))).toEqual(['README.md', 'tools.json']);
 	expect(readFileSync(output, 'utf8')).toBe('changed=true\n');
+	expect(git(root, 'rev-parse', 'HEAD')).toBe(before);
 });
 
-test('publication rejects a concurrent main update without overwriting it', () => {
-	const { root, remote, checkout, publish } = publishingFixture();
-	const other = join(root, 'other');
-	git(root, 'clone', '-b', 'main', remote, other);
-	writeFileSync(join(other, 'unrelated.txt'), 'concurrent change\n');
-	git(other, '-c', 'user.name=Other', '-c', 'user.email=other@example.com', 'commit', '-am', 'concurrent');
-	git(other, 'push', 'origin', 'main');
-	const expected = git(other, 'rev-parse', 'HEAD');
-	writeFileSync(join(checkout, 'tools.json'), 'metadata change\n');
-	expect(publish().code).not.toBe(0);
-	expect(git(root, '--git-dir', remote, 'rev-parse', 'main')).toBe(expected);
+test('generation rejects invalid whitespace instead of passing a patch', async () => {
+	const { root, output, patch, generate } = patchFixture();
+	writeFileSync(join(root, 'README.md'), 'invalid \n');
+	expect(generate().code).not.toBe(0);
+	expect(await Bun.file(patch).exists()).toBe(false);
+	expect(await Bun.file(output).exists()).toBe(false);
 });
