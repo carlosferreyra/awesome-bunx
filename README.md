@@ -58,9 +58,9 @@ Inspired by <a href="https://github.com/carlosferreyra/awesome-uvx">awesome-uvx<
 |:-----|:------------|:--------------|:--------------|
 | [esbuild](https://esbuild.github.io/) | Extremely fast JavaScript and CSS bundler and minifier | `esbuild` | 0.28.2<br>2026-08-08 |
 | [parcel](https://parceljs.org/) | Zero-configuration build tool for the web | `parcel` | 2.16.4<br>2026-02-02 |
-| [rollup](https://rollupjs.org/) | Next-generation module bundler for JavaScript libraries | `rollup` | 4.69.1<br>2026-11-30 |
+| [rollup](https://rollupjs.org/) | Next-generation module bundler for JavaScript libraries | `rollup` | 4.70.0<br>2026-12-04 |
 | [tsup](https://tsup.egoist.dev/) | Bundle TypeScript libraries with zero config, powered by esbuild | `tsup` | 9.0.0<br>2026-10-14 |
-| [vite](https://vitejs.dev/) | Next generation frontend tooling — instant dev server and optimized builds | `vite` | 8.4.0<br>2026-11-26 |
+| [vite](https://vitejs.dev/) | Next generation frontend tooling — instant dev server and optimized builds | `vite` | 8.4.1<br>2026-12-02 |
 
 
 <details>
@@ -100,10 +100,10 @@ bunx vite build
 
 | Name | Description | Executable(s) | Latest Release |
 |:-----|:------------|:--------------|:--------------|
-| [@biomejs/biome](https://biomejs.dev/) | Fast formatter and linter for JavaScript, TypeScript, JSON and more | `biome` | 2.6.9<br>2026-11-24 |
+| [@biomejs/biome](https://biomejs.dev/) | Fast formatter and linter for JavaScript, TypeScript, JSON and more | `biome` | 2.6.10<br>2026-12-03 |
 | [eslint](https://eslint.org/) | Pluggable static analyzer for JavaScript and TypeScript | `eslint` | 10.16.0<br>2026-11-27 |
-| [oxlint](https://oxc.rs/docs/guide/usage/linter.html) | Fast JavaScript/TypeScript linter written in Rust | `oxlint` | 1.96.0<br>2026-11-30 |
-| [prettier](https://prettier.io/) | Opinionated code formatter supporting many languages | `prettier` | 3.10.1<br>2026-11-12 |
+| [oxlint](https://oxc.rs/docs/guide/usage/linter.html) | Fast JavaScript/TypeScript linter written in Rust | `oxlint` | 1.97.0<br>2026-12-07 |
+| [prettier](https://prettier.io/) | Opinionated code formatter supporting many languages | `prettier` | 3.10.2<br>2026-12-03 |
 | [standard](https://standardjs.com/) | JavaScript style guide, linter, and formatter — zero config | `standard` | 17.1.2<br>2024-09-13 |
 
 
@@ -142,7 +142,7 @@ bunx prettier --write .
 | [autoprefixer](https://github.com/postcss/autoprefixer) | PostCSS plugin to parse CSS and add vendor prefixes | `autoprefixer` | 10.7.1<br>2026-11-27 |
 | [postcss-cli](https://github.com/postcss/postcss-cli) | Command line interface for PostCSS | `postcss` | 12.0.0<br>2026-09-04 |
 | [sass](https://sass-lang.com/) | Reference implementation of Sass written in Dart | `sass` | 1.108.2<br>2026-11-11 |
-| [stylelint](https://stylelint.io/) | Modern, powerful linter that helps you avoid errors and enforce CSS conventions | `stylelint` | 18.1.0<br>2026-11-20 |
+| [stylelint](https://stylelint.io/) | Modern, powerful linter that helps you avoid errors and enforce CSS conventions | `stylelint` | 18.2.0<br>2026-12-02 |
 
 
 <details>
@@ -178,7 +178,7 @@ bunx sass input.scss output.css
 |:-----|:------------|:--------------|:--------------|
 | [drizzle-kit](https://orm.drizzle.team/) | CLI companion for Drizzle ORM — migrations and schema management | `drizzle-kit` | 0.31.11<br>2026-09-21 |
 | [knex](https://knexjs.org/) | SQL query builder and migration tool for Node.js | `knex` | 3.3.0<br>2026-06-26 |
-| [prisma](https://www.prisma.io/) | Next-generation Node.js and TypeScript ORM with a migration CLI | `prisma` | 8.0.0-rc.36<br>2026-11-26 |
+| [prisma](https://www.prisma.io/) | Next-generation Node.js and TypeScript ORM with a migration CLI | `prisma` | 8.0.0-rc.40<br>2026-12-04 |
 | [sequelize-cli](https://github.com/sequelize/cli) | Command-line interface for Sequelize ORM | `sequelize` | 6.6.5<br>2026-01-05 |
 
 
@@ -207,12 +207,12 @@ bunx prisma migrate dev
 
 | Name | Description | Executable(s) | Latest Release |
 |:-----|:------------|:--------------|:--------------|
-| [firebase-tools](https://github.com/firebase/firebase-tools) | Firebase command-line interface | `firebase` | 15.37.0<br>2026-11-18 |
-| [netlify-cli](https://docs.netlify.com/cli/get-started/) | Netlify command-line tool for local development and deployment | `netlify`, `ntl` | 27.22.0<br>2026-11-30 |
-| [serverless](https://www.serverless.com/) | Build and deploy serverless applications to any cloud | `serverless`, `sls` | 4.47.0<br>2026-11-24 |
+| [firebase-tools](https://github.com/firebase/firebase-tools) | Firebase command-line interface | `firebase` | 15.38.1<br>2026-12-03 |
+| [netlify-cli](https://docs.netlify.com/cli/get-started/) | Netlify command-line tool for local development and deployment | `netlify`, `ntl` | 27.23.1<br>2026-12-07 |
+| [serverless](https://www.serverless.com/) | Build and deploy serverless applications to any cloud | `serverless`, `sls` | 4.48.0<br>2026-12-03 |
 | [sst](https://sst.dev/) | Build full-stack apps on your own infrastructure | `sst` | 4.17.2<br>2026-10-08 |
-| [vercel](https://vercel.com/docs/cli) | Deploy and manage projects on the Vercel platform | `vercel`, `vc` | 68.0.0<br>2026-11-27 |
-| [wrangler](https://developers.cloudflare.com/workers/wrangler/) | Command-line tool for building with Cloudflare Workers and Pages | `wrangler` | 4.169.1<br>2026-11-29 |
+| [vercel](https://vercel.com/docs/cli) | Deploy and manage projects on the Vercel platform | `vercel`, `vc` | 68.7.0<br>2026-12-07 |
+| [wrangler](https://developers.cloudflare.com/workers/wrangler/) | Command-line tool for building with Cloudflare Workers and Pages | `wrangler` | 4.171.1<br>2026-12-07 |
 
 
 <details>
@@ -234,7 +234,7 @@ bunx vercel
 
 | Name | Description | Executable(s) | Latest Release |
 |:-----|:------------|:--------------|:--------------|
-| [concurrently](https://github.com/open-cli-tools/concurrently) | Run multiple commands concurrently, with prefixed output | `concurrently` | 10.0.7<br>2026-11-07 |
+| [concurrently](https://github.com/open-cli-tools/concurrently) | Run multiple commands concurrently, with prefixed output | `concurrently` | 10.1.0<br>2026-12-02 |
 | [cross-env](https://github.com/kentcdodds/cross-env) | Cross-platform utility for setting environment variables | `cross-env`, `cross-env-shell` | 10.1.0<br>2025-09-29 |
 | [dotenv-cli](https://github.com/entropitor/dotenv-cli) | Run a command with environment variables loaded from a .env file | `dotenv` | 11.1.0<br>2026-10-28 |
 | [nodemon](https://nodemon.io/) | Automatically restart a Node.js app when files change | `nodemon` | 3.1.14<br>2026-02-20 |
@@ -284,11 +284,11 @@ bunx vitepress init
 
 | Name | Description | Executable(s) | Latest Release |
 |:-----|:------------|:--------------|:--------------|
-| [astro](https://astro.build/) | All-in-one web framework for content-driven sites | `astro` | 7.4.13<br>2026-11-18 |
-| [create-astro](https://docs.astro.build/en/install-and-setup/) | Scaffold a new Astro project | `create-astro` | 5.3.2<br>2026-11-13 |
-| [next](https://nextjs.org/) | The React Framework for production-grade applications | `next` | 16.4.6<br>2026-11-09 |
+| [astro](https://astro.build/) | All-in-one web framework for content-driven sites | `astro` | 7.4.14<br>2026-12-01 |
+| [create-astro](https://docs.astro.build/en/install-and-setup/) | Scaffold a new Astro project | `create-astro` | 5.3.3<br>2026-12-01 |
+| [next](https://nextjs.org/) | The React Framework for production-grade applications | `next` | 16.5.1<br>2026-12-07 |
 | [nuxi](https://nuxt.com/docs/api/commands/) | Command-line interface for the Nuxt framework | `nuxi` | 4.1.1<br>2026-11-29 |
-| [storybook](https://storybook.js.org/) | Build and document UI components in isolation | `storybook` | 10.6.9<br>2026-11-25 |
+| [storybook](https://storybook.js.org/) | Build and document UI components in isolation | `storybook` | 11.0.3<br>2026-12-07 |
 | [sv](https://svelte.dev/docs/cli/overview) | Official Svelte CLI — scaffold and manage SvelteKit projects | `sv` | 1.7.1<br>2026-11-24 |
 
 
@@ -311,7 +311,7 @@ bunx sv create my-app
 
 | Name | Description | Executable(s) | Latest Release |
 |:-----|:------------|:--------------|:--------------|
-| [knip](https://knip.dev/) | Find unused dependencies, files, and exports in JavaScript and TypeScript projects | `knip`, `knip-bun` | 6.49.0<br>2026-11-27 |
+| [knip](https://knip.dev/) | Find unused dependencies, files, and exports in JavaScript and TypeScript projects | `knip`, `knip-bun` | 6.53.0<br>2026-12-06 |
 | [npkill](https://npkill.js.org/) | Find and remove node_modules directories to free disk space | `npkill` | 1.0.0<br>2026-11-12 |
 | [npm-check](https://github.com/dylang/npm-check) | Check for outdated, incorrect and unused dependencies | `npm-check` | 6.0.1<br>2022-07-16 |
 | [npm-check-updates](https://github.com/raineorshine/npm-check-updates) | Upgrade package.json dependencies to the latest versions | `ncu`, `npm-check-updates` | 23.1.1<br>2026-10-10 |
@@ -363,7 +363,7 @@ bunx publint ./packages/my-library
 | Name | Description | Executable(s) | Latest Release |
 |:-----|:------------|:--------------|:--------------|
 | [@openapitools/openapi-generator-cli](https://openapi-generator.tech/) | Generate API clients, server stubs, and documentation from OpenAPI specs | `openapi-generator-cli` | 2.44.0<br>2026-11-26 |
-| [@redocly/cli](https://redocly.com/docs/cli/) | Lint and bundle OpenAPI descriptions with configurable validation rules | `openapi`, `redocly` | 2.86.0<br>2026-11-30 |
+| [@redocly/cli](https://redocly.com/docs/cli/) | Lint and bundle OpenAPI descriptions with configurable validation rules | `openapi`, `redocly` | 2.87.0<br>2026-12-02 |
 | [json-server](https://github.com/typicode/json-server) | Full fake REST API with zero coding in seconds | `json-server` | 1.0.0-beta.15<br>2026-03-23 |
 | [newman](https://github.com/postmanlabs/newman) | Command-line collection runner for Postman | `newman` | 6.2.3<br>2026-10-09 |
 
@@ -405,7 +405,7 @@ bunx --package @redocly/cli redocly bundle openapi.yml -o bundled.yml
 
 | Name | Description | Executable(s) | Latest Release |
 |:-----|:------------|:--------------|:--------------|
-| [create-next-app](https://nextjs.org/docs/api-reference/create-next-app) | Scaffold a new Next.js application with one command | `create-next-app` | 16.4.6<br>2026-11-09 |
+| [create-next-app](https://nextjs.org/docs/api-reference/create-next-app) | Scaffold a new Next.js application with one command | `create-next-app` | 16.5.1<br>2026-12-07 |
 | [create-t3-app](https://create.t3.gg/) | Interactive CLI to start a typesafe Next.js app (the T3 Stack) | `create-t3-app` | 7.40.0<br>2025-11-05 |
 | [create-vite](https://vitejs.dev/guide/) | Scaffold a new Vite project from an interactive prompt | `create-vite` | 9.4.0<br>2026-11-26 |
 | [degit](https://github.com/Rich-Harris/degit) | Straightforward project scaffolding via git repository cloning | `degit` | 3.10.1<br>2026-10-21 |
@@ -431,9 +431,9 @@ bunx create-next-app@latest my-app
 
 | Name | Description | Executable(s) | Latest Release |
 |:-----|:------------|:--------------|:--------------|
-| [audit-ci](https://github.com/IBM/audit-ci) | Audit dependencies in CI and fail on high-severity vulnerabilities | `audit-ci` | 7.1.0<br>2024-07-03 |
+| [audit-ci](https://github.com/IBM/audit-ci) | Audit dependencies in CI and fail on high-severity vulnerabilities | `audit-ci` | 7.1.1<br>2026-12-04 |
 | [retire](https://retirejs.github.io/retire.js/) | Scanner detecting the use of JavaScript libraries with known vulnerabilities | `retire` | 6.1.2<br>2026-11-25 |
-| [snyk](https://snyk.io/) | Find, fix, and monitor vulnerabilities in open source dependencies | `snyk` | 1.1309.0<br>2026-11-19 |
+| [snyk](https://snyk.io/) | Find, fix, and monitor vulnerabilities in open source dependencies | `snyk` | 1.1309.1<br>2026-12-04 |
 
 
 
@@ -443,10 +443,10 @@ bunx create-next-app@latest my-app
 
 | Name | Description | Executable(s) | Latest Release |
 |:-----|:------------|:--------------|:--------------|
-| [cypress](https://www.cypress.io/) | End-to-end testing framework for anything that runs in a browser | `cypress` | 16.4.0<br>2026-11-25 |
+| [cypress](https://www.cypress.io/) | End-to-end testing framework for anything that runs in a browser | `cypress` | 16.5.0<br>2026-12-01 |
 | [jest](https://jestjs.io/) | Delightful JavaScript testing framework with a focus on simplicity | `jest` | 30.5.2<br>2026-09-18 |
 | [mocha](https://mochajs.org/) | Feature-rich JavaScript test framework running on Node.js | `mocha` | 12.0.3<br>2026-10-01 |
-| [playwright](https://playwright.dev/) | Reliable end-to-end testing across all modern browsers | `playwright` | 1.65.1<br>2026-11-13 |
+| [playwright](https://playwright.dev/) | Reliable end-to-end testing across all modern browsers | `playwright` | 1.65.2<br>2026-12-01 |
 | [vitest](https://vitest.dev/) | Blazing fast unit-test framework powered by Vite | `vitest` | 5.1.2<br>2026-11-25 |
 
 
@@ -494,7 +494,7 @@ bunx --package typescript tsc --init
 | Name | Description | Executable(s) | Latest Release |
 |:-----|:------------|:--------------|:--------------|
 | [clinic](https://clinicjs.org/) | Diagnose Node.js performance issues with flame graphs and heap analysis | `clinic` | 13.0.0<br>2023-06-28 |
-| [lighthouse](https://developer.chrome.com/docs/lighthouse/overview) | Automated tool for improving quality of web pages | `lighthouse`, `chrome-debug`, `smokehouse` | 13.6.0<br>2026-10-27 |
+| [lighthouse](https://developer.chrome.com/docs/lighthouse/overview) | Automated tool for improving quality of web pages | `lighthouse`, `chrome-debug`, `smokehouse` | 13.7.0<br>2026-12-02 |
 | [size-limit](https://github.com/ai/size-limit) | Keep your JavaScript and CSS bundle size small | `size-limit` | 14.3.0<br>2026-10-22 |
 | [webpack-bundle-analyzer](https://github.com/webpack-contrib/webpack-bundle-analyzer) | Visualize the size of webpack output files with an interactive treemap | `webpack-bundle-analyzer` | 5.4.3<br>2026-11-15 |
 
@@ -568,10 +568,10 @@ bunx serve ./dist
 
 | Name | Description | Executable(s) | Latest Release |
 |:-----|:------------|:--------------|:--------------|
-| [commitizen](https://commitizen-tools.github.io/commitizen/) | Create commits that follow a specified format — interactive CLI | `cz`, `git-cz`, `commitizen` | 4.3.2<br>2026-06-12 |
+| [commitizen](https://commitizen-tools.github.io/commitizen/) | Create commits that follow a specified format — interactive CLI | `cz`, `git-cz`, `commitizen` | 6.0.0<br>2026-12-06 |
 | [husky](https://typicode.github.io/husky/) | Modern native Git hooks made easy | `husky` | 9.1.7<br>2024-11-18 |
-| [lint-staged](https://github.com/lint-staged/lint-staged) | Run linters against staged git files | `lint-staged` | 17.6.3<br>2026-11-28 |
-| [semantic-release](https://semantic-release.gitbook.io/) | Fully automated version management and package publishing | `semantic-release` | 26.0.1<br>2026-11-16 |
+| [lint-staged](https://github.com/lint-staged/lint-staged) | Run linters against staged git files | `lint-staged` | 17.7.0<br>2026-12-06 |
+| [semantic-release](https://semantic-release.gitbook.io/) | Fully automated version management and package publishing | `semantic-release` | 26.0.2<br>2026-12-07 |
 
 
 
