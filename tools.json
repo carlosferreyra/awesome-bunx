@@ -104,7 +104,7 @@
             "first_release": "2020-04-21",
             "downloads": 1290055723,
             "license": "MIT",
-            "stars": 84914,
+            "stars": 84918,
             "contributors": 1411,
             "open_prs": 386,
             "shared_repo": true,
@@ -474,7 +474,7 @@
             "downloads": 7341524,
             "stars": 46932,
             "contributors": 1248,
-            "open_prs": 115,
+            "open_prs": 116,
             "labels": []
           }
         },
@@ -948,7 +948,7 @@
             "license": "ISC",
             "stars": 12888,
             "contributors": 391,
-            "open_prs": 17,
+            "open_prs": 18,
             "labels": []
           }
         },
@@ -1134,7 +1134,7 @@
             "first_release": "2020-07-08",
             "downloads": 6893829,
             "license": "MIT",
-            "stars": 84914,
+            "stars": 84918,
             "contributors": 1411,
             "open_prs": 386,
             "shared_repo": true,
