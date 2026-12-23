@@ -70,7 +70,7 @@ judge for yourself, and don't affect what gets listed.
 |:-----|:------------|:--------------|:---------------|:-----------|:---------|:-------------------|
 | [esbuild](https://esbuild.github.io/) | Extremely fast JavaScript and CSS bundler and minifier | `esbuild` | 0.28.2<br>2026-08-08 | ★ 40.2k<br>↓ 1.9B | 130 contributors<br>152 open PRs | MIT |
 | [parcel](https://parceljs.org/) | Zero-configuration build tool for the web | `parcel` | 2.16.4<br>2026-02-02 | ★ 44k<br>↓ 1.6M | 435 contributors<br>186 open PRs | MIT |
-| [rollup](https://rollupjs.org/) | Next-generation module bundler for JavaScript libraries | `rollup` | 5.1.0<br>2026-12-19 | ★ 26.3k<br>↓ 733.8M | 534 contributors<br>41 open PRs | MIT |
+| [rollup](https://rollupjs.org/) | Next-generation module bundler for JavaScript libraries | `rollup` | 5.2.1<br>2026-12-22 | ★ 26.3k<br>↓ 733.8M | 534 contributors<br>41 open PRs | MIT |
 | [tsup](https://tsup.egoist.dev/) | Bundle TypeScript libraries with zero config, powered by esbuild | `tsup` | 9.0.0<br>2026-10-14 | ★ 11.3k<br>↓ 56.3M | 103 contributors<br>52 open PRs | MIT |
 | [vite](https://vitejs.dev/) | Next generation frontend tooling — instant dev server and optimized builds | `vite` | 8.4.5<br>2026-12-21 | ★ 84.9k\*<br>↓ 1.2B | 1.4k contributors\*<br>386 open PRs\* | MIT |
 
@@ -112,10 +112,10 @@ bunx vite build
 
 | Name | Description | Executable(s) | Latest release | Popularity | Activity | License and labels |
 |:-----|:------------|:--------------|:---------------|:-----------|:---------|:-------------------|
-| [@biomejs/biome](https://biomejs.dev/) | Fast formatter and linter for JavaScript, TypeScript, JSON and more | `biome` | 2.6.11<br>2026-12-12 | ★ 26.5k<br>↓ 131.3M | 842 contributors<br>273 open PRs | MIT OR Apache-2.0 |
+| [@biomejs/biome](https://biomejs.dev/) | Fast formatter and linter for JavaScript, TypeScript, JSON and more | `biome` | 2.6.12<br>2026-12-22 | ★ 26.5k<br>↓ 131.3M | 842 contributors<br>273 open PRs | MIT OR Apache-2.0 |
 | [eslint](https://eslint.org/) | Pluggable static analyzer for JavaScript and TypeScript | `eslint` | 10.17.0<br>2026-12-11 | ★ 27.7k<br>↓ 923.8M | 1.2k contributors<br>40 open PRs | MIT |
-| [oxlint](https://oxc.rs/docs/guide/usage/linter.html) | Fast JavaScript/TypeScript linter written in Rust | `oxlint` | 1.98.0<br>2026-12-14 | ★ 23.9k<br>↓ 242.8M | 524 contributors<br>597 open PRs | MIT |
-| [prettier](https://prettier.io/) | Opinionated code formatter supporting many languages | `prettier` | 3.10.3<br>2026-12-14 | ★ 52.8k<br>↓ 847.3M | 886 contributors<br>399 open PRs | MIT |
+| [oxlint](https://oxc.rs/docs/guide/usage/linter.html) | Fast JavaScript/TypeScript linter written in Rust | `oxlint` | 1.99.0<br>2026-12-21 | ★ 23.9k<br>↓ 242.8M | 524 contributors<br>597 open PRs | MIT |
+| [prettier](https://prettier.io/) | Opinionated code formatter supporting many languages | `prettier` | 3.10.3<br>2026-12-14 | ★ 52.8k<br>↓ 847.3M | 886 contributors<br>401 open PRs | MIT |
 | [standard](https://standardjs.com/) | JavaScript style guide, linter, and formatter — zero config | `standard` | 17.1.2<br>2024-09-13 | ★ 29.4k<br>↓ 2.2M | 190 contributors<br>15 open PRs | MIT<br>**Quiet** |
 
 
@@ -153,8 +153,8 @@ bunx prettier --write .
 | [@tailwindcss/cli](https://tailwindcss.com/docs/installation/tailwind-cli) | Compile Tailwind CSS stylesheets with the official CLI | `tailwindcss` | 4.3.5<br>2026-11-06 | ★ 99.2k<br>↓ 21.3M | 413 contributors<br>116 open PRs | MIT |
 | [autoprefixer](https://github.com/postcss/autoprefixer) | PostCSS plugin to parse CSS and add vendor prefixes | `autoprefixer` | 10.7.1<br>2026-11-27 | ★ 22.1k<br>↓ 355.8M | 236 contributors<br>5 open PRs | MIT |
 | [postcss-cli](https://github.com/postcss/postcss-cli) | Command line interface for PostCSS | `postcss` | 12.0.0<br>2026-09-04 | ★ 858<br>↓ 6.6M | 53 contributors<br>2 open PRs | MIT |
-| [sass](https://sass-lang.com/) | Reference implementation of Sass written in Dart | `sass` | 2.2.0<br>2026-12-19 | ★ 4.2k<br>↓ 194.5M | 75 contributors<br>19 open PRs | MIT |
-| [stylelint](https://stylelint.io/) | Modern, powerful linter that helps you avoid errors and enforce CSS conventions | `stylelint` | 18.2.0<br>2026-12-02 | ★ 11.5k<br>↓ 65.2M | 491 contributors<br>5 open PRs | MIT |
+| [sass](https://sass-lang.com/) | Reference implementation of Sass written in Dart | `sass` | 2.3.0<br>2026-12-22 | ★ 4.2k<br>↓ 194.5M | 75 contributors<br>19 open PRs | MIT |
+| [stylelint](https://stylelint.io/) | Modern, powerful linter that helps you avoid errors and enforce CSS conventions | `stylelint` | 18.2.0<br>2026-12-02 | ★ 11.5k<br>↓ 65.2M | 491 contributors<br>3 open PRs | MIT |
 
 
 <details>
@@ -190,7 +190,7 @@ bunx sass input.scss output.css
 |:-----|:------------|:--------------|:---------------|:-----------|:---------|:-------------------|
 | [drizzle-kit](https://orm.drizzle.team/) | CLI companion for Drizzle ORM — migrations and schema management | `drizzle-kit` | 0.31.11<br>2026-09-21 | ★ 36.6k<br>↓ 184.7M | 137 contributors<br>679 open PRs | MIT |
 | [knex](https://knexjs.org/) | SQL query builder and migration tool for Node.js | `knex` | 3.3.0<br>2026-06-26 | ★ 20.3k<br>↓ 30.6M | 622 contributors<br>228 open PRs | MIT |
-| [prisma](https://www.prisma.io/) | Next-generation Node.js and TypeScript ORM with a migration CLI | `prisma` | 8.0.0-rc.45<br>2026-12-17 | ★ 26<br>↓ 111.2M | 17 contributors<br>12 open PRs | Apache-2.0 |
+| [prisma](https://www.prisma.io/) | Next-generation Node.js and TypeScript ORM with a migration CLI | `prisma` | 8.0.1<br>2026-12-22 | ★ 26<br>↓ 111.2M | 17 contributors<br>12 open PRs | Apache-2.0 |
 | [sequelize-cli](https://github.com/sequelize/cli) | Command-line interface for Sequelize ORM | `sequelize` | 6.6.5<br>2026-01-05 | ★ 2.5k<br>↓ 6.7M | 105 contributors<br>31 open PRs | MIT |
 
 
@@ -220,11 +220,11 @@ bunx prisma migrate dev
 | Name | Description | Executable(s) | Latest release | Popularity | Activity | License and labels |
 |:-----|:------------|:--------------|:---------------|:-----------|:---------|:-------------------|
 | [firebase-tools](https://github.com/firebase/firebase-tools) | Firebase command-line interface | `firebase` | 16.0.1<br>2026-12-17 | ★ 4.5k<br>↓ 23.1M | 412 contributors<br>693 open PRs | MIT |
-| [netlify-cli](https://docs.netlify.com/cli/get-started/) | Netlify command-line tool for local development and deployment | `netlify`, `ntl` | 27.31.0<br>2026-12-17 | ★ 1.9k<br>↓ 2.1M | 234 contributors<br>58 open PRs | MIT |
+| [netlify-cli](https://docs.netlify.com/cli/get-started/) | Netlify command-line tool for local development and deployment | `netlify`, `ntl` | 27.33.0<br>2026-12-21 | ★ 1.9k<br>↓ 2.1M | 234 contributors<br>58 open PRs | MIT |
 | [serverless](https://www.serverless.com/) | Build and deploy serverless applications to any cloud | `serverless`, `sls` | 4.50.0<br>2026-12-16 | ★ 46.9k<br>↓ 7.3M | 1.2k contributors<br>115 open PRs | — |
 | [sst](https://sst.dev/) | Build full-stack apps on your own infrastructure | `sst` | 4.17.2<br>2026-10-08 | ★ 26.5k<br>↓ 7.9M | 298 contributors<br>126 open PRs | MIT |
-| [vercel](https://vercel.com/docs/cli) | Deploy and manage projects on the Vercel platform | `vercel`, `vc` | 69.6.1<br>2026-12-21 | ★ 16.7k<br>↓ 25.4M | 456 contributors<br>456 open PRs | Apache-2.0 |
-| [wrangler](https://developers.cloudflare.com/workers/wrangler/) | Command-line tool for building with Cloudflare Workers and Pages | `wrangler` | 4.176.1<br>2026-12-21 | ★ 4.8k<br>↓ 223.8M | 663 contributors<br>162 open PRs | MIT OR Apache-2.0 |
+| [vercel](https://vercel.com/docs/cli) | Deploy and manage projects on the Vercel platform | `vercel`, `vc` | 69.8.0<br>2026-12-22 | ★ 16.7k<br>↓ 25.4M | 456 contributors<br>456 open PRs | Apache-2.0 |
+| [wrangler](https://developers.cloudflare.com/workers/wrangler/) | Command-line tool for building with Cloudflare Workers and Pages | `wrangler` | 4.177.0<br>2026-12-22 | ★ 4.8k<br>↓ 223.8M | 663 contributors<br>162 open PRs | MIT OR Apache-2.0 |
 
 
 <details>
@@ -260,7 +260,7 @@ bunx vercel
 
 | Name | Description | Executable(s) | Latest release | Popularity | Activity | License and labels |
 |:-----|:------------|:--------------|:---------------|:-----------|:---------|:-------------------|
-| [@11ty/eleventy](https://www.11ty.dev/) | Simpler static site generator | `eleventy` | 3.1.8<br>2026-11-03 | ★ 20.1k<br>↓ 1.4M | 134 contributors<br>2 open PRs | MIT |
+| [@11ty/eleventy](https://www.11ty.dev/) | Simpler static site generator | `eleventy` | 3.2.0<br>2026-12-23 | ★ 20.1k<br>↓ 1.4M | 134 contributors<br>2 open PRs | MIT |
 | [typedoc](https://typedoc.org/) | API documentation generator for TypeScript projects | `typedoc` | 0.28.20<br>2026-07-05 | ★ 8.4k<br>↓ 28.1M | 263 contributors<br>27 open PRs | Apache-2.0 |
 | [vitepress](https://vitepress.dev/) | Vite-powered static site generator for technical documentation | `vitepress` | 1.6.4<br>2025-08-05 | ★ 18.6k<br>↓ 8.4M | 446 contributors<br>147 open PRs | MIT<br>**Quiet** |
 
@@ -296,12 +296,12 @@ bunx vitepress init
 
 | Name | Description | Executable(s) | Latest release | Popularity | Activity | License and labels |
 |:-----|:------------|:--------------|:---------------|:-----------|:---------|:-------------------|
-| [astro](https://astro.build/) | All-in-one web framework for content-driven sites | `astro` | 7.5.2<br>2026-12-15 | ★ 64.8k\*<br>↓ 56.9M | 1.3k contributors\*<br>123 open PRs\* | MIT |
+| [astro](https://astro.build/) | All-in-one web framework for content-driven sites | `astro` | 7.5.3<br>2026-12-21 | ★ 64.8k\*<br>↓ 56.9M | 1.3k contributors\*<br>123 open PRs\* | MIT |
 | [create-astro](https://docs.astro.build/en/install-and-setup/) | Scaffold a new Astro project | `create-astro` | 5.3.3<br>2026-12-01 | ★ 64.8k\*<br>↓ 621.8k | 1.3k contributors\*<br>123 open PRs\* | MIT |
 | [next](https://nextjs.org/) | The React Framework for production-grade applications | `next` | 16.5.3<br>2026-12-17 | ★ 144.1k\*<br>↓ 390.1M | 4.2k contributors\*<br>3.1k open PRs\* | MIT |
 | [nuxi](https://nuxt.com/docs/api/commands/) | Command-line interface for the Nuxt framework | `nuxi` | 4.2.0<br>2026-12-15 | ★ 403<br>↓ 1.3M | 118 contributors<br>13 open PRs | MIT |
-| [storybook](https://storybook.js.org/) | Build and document UI components in isolation | `storybook` | 11.0.7<br>2026-12-16 | ★ 92k<br>↓ 170.9M | 2.9k contributors<br>282 open PRs | MIT |
-| [sv](https://svelte.dev/docs/cli/overview) | Official Svelte CLI — scaffold and manage SvelteKit projects | `sv` | 1.11.0<br>2026-12-18 | ★ 517<br>↓ 860.9k | 79 contributors<br>16 open PRs | MIT |
+| [storybook](https://storybook.js.org/) | Build and document UI components in isolation | `storybook` | 11.1.0<br>2026-12-22 | ★ 92k<br>↓ 170.9M | 2.9k contributors<br>282 open PRs | MIT |
+| [sv](https://svelte.dev/docs/cli/overview) | Official Svelte CLI — scaffold and manage SvelteKit projects | `sv` | 1.12.1<br>2026-12-21 | ★ 517<br>↓ 860.9k | 79 contributors<br>16 open PRs | MIT |
 
 
 <details>
@@ -323,12 +323,12 @@ bunx sv create my-app
 
 | Name | Description | Executable(s) | Latest release | Popularity | Activity | License and labels |
 |:-----|:------------|:--------------|:---------------|:-----------|:---------|:-------------------|
-| [knip](https://knip.dev/) | Find unused dependencies, files, and exports in JavaScript and TypeScript projects | `knip`, `knip-bun` | 6.57.0<br>2026-12-19 | ★ 12.8k<br>↓ 152.1M | 389 contributors<br>17 open PRs | ISC |
+| [knip](https://knip.dev/) | Find unused dependencies, files, and exports in JavaScript and TypeScript projects | `knip`, `knip-bun` | 6.57.0<br>2026-12-19 | ★ 12.8k<br>↓ 152.1M | 391 contributors<br>17 open PRs | ISC |
 | [npkill](https://npkill.js.org/) | Find and remove node_modules directories to free disk space | `npkill` | 1.0.0<br>2026-11-12 | ★ 9.8k<br>↓ 83.9k | 38 contributors<br>8 open PRs | MIT |
 | [npm-check](https://github.com/dylang/npm-check) | Check for outdated, incorrect and unused dependencies | `npm-check` | 6.0.1<br>2022-07-16 | ★ 6.6k<br>↓ 966.2k | 47 contributors<br>26 open PRs | MIT<br>**Quiet** |
 | [npm-check-updates](https://github.com/raineorshine/npm-check-updates) | Upgrade package.json dependencies to the latest versions | `ncu`, `npm-check-updates` | 23.1.1<br>2026-10-10 | ★ 10.3k<br>↓ 4.8M | 167 contributors<br>25 open PRs | Apache-2.0 |
 | [publint](https://publint.dev/) | Check npm package exports and published files for compatibility problems | `publint` | 0.3.25<br>2026-10-01 | ★ 1.3k<br>↓ 12.7M | 21 contributors<br>13 open PRs | MIT |
-| [taze](https://github.com/antfu/taze) | Modern cli tool that keeps deps fresh | `taze` | 21.3.0<br>2026-09-30 | ★ 4.3k<br>↓ 675k | 88 contributors<br>5 open PRs | MIT |
+| [taze](https://github.com/antfu/taze) | Modern cli tool that keeps deps fresh | `taze` | 21.4.0<br>2026-12-22 | ★ 4.3k<br>↓ 675k | 88 contributors<br>5 open PRs | MIT |
 
 
 <details>
@@ -375,7 +375,7 @@ bunx publint ./packages/my-library
 | Name | Description | Executable(s) | Latest release | Popularity | Activity | License and labels |
 |:-----|:------------|:--------------|:---------------|:-----------|:---------|:-------------------|
 | [@openapitools/openapi-generator-cli](https://openapi-generator.tech/) | Generate API clients, server stubs, and documentation from OpenAPI specs | `openapi-generator-cli` | 2.44.1<br>2026-12-09 | ★ 1.9k<br>↓ 8.9M | 48 contributors<br>23 open PRs | Apache-2.0 |
-| [@redocly/cli](https://redocly.com/docs/cli/) | Lint and bundle OpenAPI descriptions with configurable validation rules | `openapi`, `redocly` | 2.97.0<br>2026-12-18 | ★ 1.5k<br>↓ 22.5M | 171 contributors<br>71 open PRs | MIT |
+| [@redocly/cli](https://redocly.com/docs/cli/) | Lint and bundle OpenAPI descriptions with configurable validation rules | `openapi`, `redocly` | 2.98.0<br>2026-12-21 | ★ 1.5k<br>↓ 22.5M | 171 contributors<br>72 open PRs | MIT |
 | [json-server](https://github.com/typicode/json-server) | Full fake REST API with zero coding in seconds | `json-server` | 1.0.0-beta.15<br>2026-03-23 | ★ 75.7k<br>↓ 1.7M | 96 contributors<br>114 open PRs | MIT |
 | [newman](https://github.com/postmanlabs/newman) | Command-line collection runner for Postman | `newman` | 6.2.3<br>2026-10-09 | ★ 7.2k<br>↓ 3.2M | 123 contributors<br>92 open PRs | Apache-2.0 |
 
@@ -455,7 +455,7 @@ bunx create-next-app@latest my-app
 
 | Name | Description | Executable(s) | Latest release | Popularity | Activity | License and labels |
 |:-----|:------------|:--------------|:---------------|:-----------|:---------|:-------------------|
-| [cypress](https://www.cypress.io/) | End-to-end testing framework for anything that runs in a browser | `cypress` | 16.6.0<br>2026-12-15 | ★ 51.1k<br>↓ 32.1M | 569 contributors<br>59 open PRs | MIT |
+| [cypress](https://www.cypress.io/) | End-to-end testing framework for anything that runs in a browser | `cypress` | 16.7.0<br>2026-12-22 | ★ 51.1k<br>↓ 32.1M | 569 contributors<br>59 open PRs | MIT |
 | [jest](https://jestjs.io/) | Delightful JavaScript testing framework with a focus on simplicity | `jest` | 30.5.2<br>2026-09-18 | ★ 45.4k<br>↓ 267.1M | 1.7k contributors<br>166 open PRs | MIT |
 | [mocha](https://mochajs.org/) | Feature-rich JavaScript test framework running on Node.js | `mocha` | 12.0.3<br>2026-10-01 | ★ 22.9k<br>↓ 63M | 628 contributors<br>67 open PRs | MIT |
 | [playwright](https://playwright.dev/) | Reliable end-to-end testing across all modern browsers | `playwright` | 1.66.1<br>2026-12-17 | ★ 103.2k<br>↓ 808.2M | 839 contributors<br>6 open PRs | Apache-2.0 |
