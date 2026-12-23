@@ -221,7 +221,7 @@ bunx prisma migrate dev
 |:-----|:------------|:--------------|:---------------|:-----------|:---------|:-------------------|
 | [firebase-tools](https://github.com/firebase/firebase-tools) | Firebase command-line interface | `firebase` | 16.0.1<br>2026-12-17 | ★ 4.5k<br>↓ 23.1M | 412 contributors<br>693 open PRs | MIT |
 | [netlify-cli](https://docs.netlify.com/cli/get-started/) | Netlify command-line tool for local development and deployment | `netlify`, `ntl` | 27.33.0<br>2026-12-21 | ★ 1.9k<br>↓ 2.1M | 234 contributors<br>58 open PRs | MIT |
-| [serverless](https://www.serverless.com/) | Build and deploy serverless applications to any cloud | `serverless`, `sls` | 4.50.0<br>2026-12-16 | ★ 46.9k<br>↓ 7.3M | 1.2k contributors<br>115 open PRs | — |
+| [serverless](https://www.serverless.com/) | Build and deploy serverless applications to any cloud | `serverless`, `sls` | 4.50.0<br>2026-12-16 | ★ 46.9k<br>↓ 7.3M | 1.2k contributors<br>116 open PRs | — |
 | [sst](https://sst.dev/) | Build full-stack apps on your own infrastructure | `sst` | 4.17.2<br>2026-10-08 | ★ 26.5k<br>↓ 7.9M | 298 contributors<br>126 open PRs | MIT |
 | [vercel](https://vercel.com/docs/cli) | Deploy and manage projects on the Vercel platform | `vercel`, `vc` | 69.8.0<br>2026-12-22 | ★ 16.7k<br>↓ 25.4M | 456 contributors<br>456 open PRs | Apache-2.0 |
 | [wrangler](https://developers.cloudflare.com/workers/wrangler/) | Command-line tool for building with Cloudflare Workers and Pages | `wrangler` | 4.177.0<br>2026-12-22 | ★ 4.8k<br>↓ 223.8M | 663 contributors<br>162 open PRs | MIT OR Apache-2.0 |
@@ -323,7 +323,7 @@ bunx sv create my-app
 
 | Name | Description | Executable(s) | Latest release | Popularity | Activity | License and labels |
 |:-----|:------------|:--------------|:---------------|:-----------|:---------|:-------------------|
-| [knip](https://knip.dev/) | Find unused dependencies, files, and exports in JavaScript and TypeScript projects | `knip`, `knip-bun` | 6.57.0<br>2026-12-19 | ★ 12.8k<br>↓ 152.1M | 391 contributors<br>17 open PRs | ISC |
+| [knip](https://knip.dev/) | Find unused dependencies, files, and exports in JavaScript and TypeScript projects | `knip`, `knip-bun` | 6.57.0<br>2026-12-19 | ★ 12.8k<br>↓ 152.1M | 391 contributors<br>18 open PRs | ISC |
 | [npkill](https://npkill.js.org/) | Find and remove node_modules directories to free disk space | `npkill` | 1.0.0<br>2026-11-12 | ★ 9.8k<br>↓ 83.9k | 38 contributors<br>8 open PRs | MIT |
 | [npm-check](https://github.com/dylang/npm-check) | Check for outdated, incorrect and unused dependencies | `npm-check` | 6.0.1<br>2022-07-16 | ★ 6.6k<br>↓ 966.2k | 47 contributors<br>26 open PRs | MIT<br>**Quiet** |
 | [npm-check-updates](https://github.com/raineorshine/npm-check-updates) | Upgrade package.json dependencies to the latest versions | `ncu`, `npm-check-updates` | 23.1.1<br>2026-10-10 | ★ 10.3k<br>↓ 4.8M | 167 contributors<br>25 open PRs | Apache-2.0 |
