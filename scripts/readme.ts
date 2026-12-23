@@ -46,6 +46,38 @@ function sortTools(tools: Record<string, Tool>): [string, Tool][] {
 	return Object.entries(tools).sort(([a], [b]) => a.toLowerCase().localeCompare(b.toLowerCase()));
 }
 
+/** 1234 -> 1.2k, rounded down. */
+function short(count: number): string {
+	for (const [size, suffix] of [[1e9, 'B'], [1e6, 'M'], [1e3, 'k']] as const) {
+		if (count >= size) return `${Math.floor((count * 10) / size) / 10}${suffix}`;
+	}
+	return String(count);
+}
+
+const cell = (lines: string[]) => lines.join('<br>') || '—';
+
+function popularity({ metrics = {} }: any): string {
+	const lines: string[] = [];
+	if ('stars' in metrics) lines.push(`★ ${short(metrics.stars)}${metrics.shared_repo ? '\\*' : ''}`);
+	if ('downloads' in metrics) lines.push(`↓ ${short(metrics.downloads)}`);
+	return cell(lines);
+}
+
+function activity({ metrics = {} }: any): string {
+	const lines: string[] = [];
+	for (const [field, noun] of [['contributors', 'contributor'], ['open_prs', 'open PR']]) {
+		if (!(field in metrics)) continue;
+		const count = metrics[field];
+		lines.push(`${short(count)} ${noun}${count === 1 ? '' : 's'}${metrics.shared_repo ? '\\*' : ''}`);
+	}
+	return cell(lines);
+}
+
+function labels({ metrics = {} }: any): string {
+	const license = metrics.license ? [metrics.license] : [];
+	return cell([...license, ...(metrics.labels ?? []).map((label: string) => `**${label}**`)]);
+}
+
 function generateReadme(): void {
 	const args = process.argv.slice(2);
 	if (args.some((arg) => arg !== '--check')) {
@@ -66,6 +98,10 @@ function generateReadme(): void {
 		lstripBlocks: false,
 	});
 	env.addFilter('escape_pipe', (s: string) => s.replace(/\|/g, '\\|'));
+
+	env.addFilter('popularity', popularity);
+	env.addFilter('activity', activity);
+	env.addFilter('labels', labels);
 
 	const content = env.render(TEMPLATE_NAME, {
 		categories: rendered,
