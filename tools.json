@@ -52,8 +52,8 @@
           "execs": [
             "rollup"
           ],
-          "version": "5.1.0",
-          "last_release": "2026-12-19",
+          "version": "5.2.1",
+          "last_release": "2026-12-22",
           "metrics": {
             "first_release": "2015-05-14",
             "downloads": 733821208,
@@ -104,7 +104,7 @@
             "first_release": "2020-04-21",
             "downloads": 1290055723,
             "license": "MIT",
-            "stars": 84913,
+            "stars": 84914,
             "contributors": 1411,
             "open_prs": 386,
             "shared_repo": true,
@@ -129,13 +129,13 @@
               "description": "Lint and format the current project in one pass"
             }
           ],
-          "version": "2.6.11",
-          "last_release": "2026-12-12",
+          "version": "2.6.12",
+          "last_release": "2026-12-22",
           "metrics": {
             "first_release": "2023-08-17",
             "downloads": 131367619,
             "license": "MIT OR Apache-2.0",
-            "stars": 26509,
+            "stars": 26508,
             "contributors": 842,
             "open_prs": 273,
             "labels": []
@@ -165,8 +165,8 @@
           "execs": [
             "oxlint"
           ],
-          "version": "1.98.0",
-          "last_release": "2026-12-14",
+          "version": "1.99.0",
+          "last_release": "2026-12-21",
           "metrics": {
             "first_release": "2023-06-27",
             "downloads": 242822203,
@@ -197,7 +197,7 @@
             "license": "MIT",
             "stars": 52851,
             "contributors": 886,
-            "open_prs": 399,
+            "open_prs": 401,
             "labels": []
           }
         },
@@ -275,8 +275,8 @@
               "description": "Compile a Sass file to CSS"
             }
           ],
-          "version": "2.2.0",
-          "last_release": "2026-12-19",
+          "version": "2.3.0",
+          "last_release": "2026-12-22",
           "metrics": {
             "first_release": "2017-06-06",
             "downloads": 194573131,
@@ -301,7 +301,7 @@
             "license": "MIT",
             "stars": 11585,
             "contributors": 491,
-            "open_prs": 5,
+            "open_prs": 3,
             "labels": []
           }
         },
@@ -387,8 +387,8 @@
               "description": "Create and apply a new development migration"
             }
           ],
-          "version": "8.0.0-rc.45",
-          "last_release": "2026-12-17",
+          "version": "8.0.1",
+          "last_release": "2026-12-22",
           "metrics": {
             "first_release": "2016-06-03",
             "downloads": 111215811,
@@ -448,8 +448,8 @@
             "netlify",
             "ntl"
           ],
-          "version": "27.31.0",
-          "last_release": "2026-12-17",
+          "version": "27.33.0",
+          "last_release": "2026-12-21",
           "metrics": {
             "first_release": "2014-10-15",
             "downloads": 2101105,
@@ -509,8 +509,8 @@
               "description": "Deploy the current directory to a preview URL"
             }
           ],
-          "version": "69.6.1",
-          "last_release": "2026-12-21",
+          "version": "69.8.0",
+          "last_release": "2026-12-22",
           "metrics": {
             "first_release": "2020-03-03",
             "downloads": 25465317,
@@ -527,8 +527,8 @@
           "execs": [
             "wrangler"
           ],
-          "version": "4.176.1",
-          "last_release": "2026-12-21",
+          "version": "4.177.0",
+          "last_release": "2026-12-22",
           "metrics": {
             "first_release": "2012-06-19",
             "downloads": 223835627,
@@ -661,8 +661,8 @@
               "description": "Build and serve an Eleventy site locally"
             }
           ],
-          "version": "3.1.8",
-          "last_release": "2026-11-03",
+          "version": "3.2.0",
+          "last_release": "2026-12-23",
           "metrics": {
             "first_release": "2018-01-09",
             "downloads": 1403989,
@@ -729,8 +729,8 @@
           "execs": [
             "astro"
           ],
-          "version": "7.5.2",
-          "last_release": "2026-12-15",
+          "version": "7.5.3",
+          "last_release": "2026-12-21",
           "metrics": {
             "first_release": "2021-03-13",
             "downloads": 56984665,
@@ -775,7 +775,7 @@
             "license": "MIT",
             "stars": 144149,
             "contributors": 4210,
-            "open_prs": 3183,
+            "open_prs": 3182,
             "shared_repo": true,
             "labels": []
           }
@@ -810,8 +810,8 @@
               "description": "Create a new SvelteKit project"
             }
           ],
-          "version": "1.11.0",
-          "last_release": "2026-12-18",
+          "version": "1.12.1",
+          "last_release": "2026-12-21",
           "metrics": {
             "first_release": "2013-05-27",
             "downloads": 860914,
@@ -828,8 +828,8 @@
           "execs": [
             "storybook"
           ],
-          "version": "11.0.7",
-          "last_release": "2026-12-16",
+          "version": "11.1.0",
+          "last_release": "2026-12-22",
           "metrics": {
             "first_release": "2016-04-04",
             "downloads": 170946822,
@@ -915,8 +915,8 @@
           "execs": [
             "taze"
           ],
-          "version": "21.3.0",
-          "last_release": "2026-09-30",
+          "version": "21.4.0",
+          "last_release": "2026-12-22",
           "metrics": {
             "first_release": "2020-07-22",
             "downloads": 675031,
@@ -947,7 +947,7 @@
             "downloads": 152189384,
             "license": "ISC",
             "stars": 12888,
-            "contributors": 389,
+            "contributors": 391,
             "open_prs": 17,
             "labels": []
           }
@@ -1059,15 +1059,15 @@
               "description": "Bundle an OpenAPI description and its referenced files"
             }
           ],
-          "version": "2.97.0",
-          "last_release": "2026-12-18",
+          "version": "2.98.0",
+          "last_release": "2026-12-21",
           "metrics": {
             "first_release": "2022-05-06",
             "downloads": 22575789,
             "license": "MIT",
             "stars": 1574,
             "contributors": 171,
-            "open_prs": 71,
+            "open_prs": 72,
             "labels": []
           }
         }
@@ -1097,7 +1097,7 @@
             "license": "MIT",
             "stars": 144149,
             "contributors": 4210,
-            "open_prs": 3183,
+            "open_prs": 3182,
             "shared_repo": true,
             "labels": []
           }
@@ -1134,7 +1134,7 @@
             "first_release": "2020-07-08",
             "downloads": 6893829,
             "license": "MIT",
-            "stars": 84913,
+            "stars": 84914,
             "contributors": 1411,
             "open_prs": 386,
             "shared_repo": true,
@@ -1249,8 +1249,8 @@
           "execs": [
             "cypress"
           ],
-          "version": "16.6.0",
-          "last_release": "2026-12-15",
+          "version": "16.7.0",
+          "last_release": "2026-12-22",
           "metrics": {
             "first_release": "2014-03-09",
             "downloads": 32179547,
@@ -1315,7 +1315,7 @@
             "first_release": "2015-01-23",
             "downloads": 808284173,
             "license": "Apache-2.0",
-            "stars": 103225,
+            "stars": 103227,
             "contributors": 839,
             "open_prs": 6,
             "labels": []
@@ -1333,7 +1333,7 @@
             "first_release": "2021-12-03",
             "downloads": 847670400,
             "license": "MIT",
-            "stars": 17677,
+            "stars": 17676,
             "contributors": 854,
             "open_prs": 39,
             "labels": []
