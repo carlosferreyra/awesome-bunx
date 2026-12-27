@@ -1,1760 +1,1773 @@
 {
-  "categories": [
-    {
-      "name": "Build Tools & Bundlers",
-      "slug": "build-tools-and-bundlers",
-      "tools": {
-        "esbuild": {
-          "description": "Extremely fast JavaScript and CSS bundler and minifier",
-          "url": "https://esbuild.github.io/",
-          "execs": [
-            "esbuild"
-          ],
-          "examples": [
-            {
-              "cmd": "bunx esbuild src/index.ts --bundle --outfile=dist/bundle.js",
-              "description": "Bundle a TypeScript entry into a single JS file"
-            }
-          ],
-          "version": "0.28.2",
-          "last_release": "2026-08-08",
-          "metrics": {
-            "first_release": "2017-11-26",
-            "downloads": 1925932840,
-            "license": "MIT",
-            "stars": 40296,
-            "contributors": 130,
-            "open_prs": 152,
-            "labels": []
-          }
-        },
-        "parcel": {
-          "description": "Zero-configuration build tool for the web",
-          "url": "https://parceljs.org/",
-          "execs": [
-            "parcel"
-          ],
-          "version": "2.16.4",
-          "last_release": "2026-02-02",
-          "metrics": {
-            "first_release": "2013-05-02",
-            "downloads": 1607035,
-            "license": "MIT",
-            "stars": 44032,
-            "contributors": 435,
-            "open_prs": 186,
-            "labels": []
-          }
-        },
-        "rollup": {
-          "description": "Next-generation module bundler for JavaScript libraries",
-          "url": "https://rollupjs.org/",
-          "execs": [
-            "rollup"
-          ],
-          "version": "5.2.1",
-          "last_release": "2026-12-22",
-          "metrics": {
-            "first_release": "2015-05-14",
-            "downloads": 733821208,
-            "license": "MIT",
-            "stars": 26344,
-            "contributors": 534,
-            "open_prs": 41,
-            "labels": []
-          }
-        },
-        "tsup": {
-          "description": "Bundle TypeScript libraries with zero config, powered by esbuild",
-          "url": "https://tsup.egoist.dev/",
-          "execs": [
-            "tsup"
-          ],
-          "version": "9.0.0",
-          "last_release": "2026-10-14",
-          "metrics": {
-            "first_release": "2020-05-10",
-            "downloads": 56385115,
-            "license": "MIT",
-            "stars": 11399,
-            "contributors": 103,
-            "open_prs": 52,
-            "labels": []
-          }
-        },
-        "vite": {
-          "description": "Next generation frontend tooling — instant dev server and optimized builds",
-          "url": "https://vitejs.dev/",
-          "execs": [
-            "vite"
-          ],
-          "examples": [
-            {
-              "cmd": "bunx vite",
-              "description": "Start the Vite dev server in the current project"
-            },
-            {
-              "cmd": "bunx vite build",
-              "description": "Produce a production build"
-            }
-          ],
-          "version": "8.4.5",
-          "last_release": "2026-12-21",
-          "metrics": {
-            "first_release": "2020-04-21",
-            "downloads": 1290055723,
-            "license": "MIT",
-            "stars": 84918,
-            "contributors": 1411,
-            "open_prs": 386,
-            "shared_repo": true,
-            "labels": []
-          }
-        }
+ "categories": [
+  {
+   "name": "Build Tools & Bundlers",
+   "slug": "build-tools-and-bundlers",
+   "tools": {
+    "esbuild": {
+     "description": "Extremely fast JavaScript and CSS bundler and minifier",
+     "url": "https://esbuild.github.io/",
+     "execs": [
+      "esbuild"
+     ],
+     "examples": [
+      {
+       "cmd": "bunx esbuild src/index.ts --bundle --outfile=dist/bundle.js",
+       "description": "Bundle a TypeScript entry into a single JS file"
       }
+     ],
+     "version": "0.28.2",
+     "last_release": "2026-08-08",
+     "metrics": {
+      "first_release": "2017-11-26",
+      "downloads": 1925932840,
+      "license": "MIT",
+      "stars": 40296,
+      "contributors": 130,
+      "open_prs": 152,
+      "labels": []
+     }
     },
-    {
-      "name": "Code Quality & Linters",
-      "slug": "code-quality-and-linters",
-      "tools": {
-        "@biomejs/biome": {
-          "description": "Fast formatter and linter for JavaScript, TypeScript, JSON and more",
-          "url": "https://biomejs.dev/",
-          "execs": [
-            "biome"
-          ],
-          "examples": [
-            {
-              "cmd": "bunx --package @biomejs/biome biome check .",
-              "description": "Lint and format the current project in one pass"
-            }
-          ],
-          "version": "2.6.12",
-          "last_release": "2026-12-22",
-          "metrics": {
-            "first_release": "2023-08-17",
-            "downloads": 131367619,
-            "license": "MIT OR Apache-2.0",
-            "stars": 26508,
-            "contributors": 842,
-            "open_prs": 273,
-            "labels": []
-          }
-        },
-        "eslint": {
-          "description": "Pluggable static analyzer for JavaScript and TypeScript",
-          "url": "https://eslint.org/",
-          "execs": [
-            "eslint"
-          ],
-          "version": "10.17.0",
-          "last_release": "2026-12-11",
-          "metrics": {
-            "first_release": "2013-07-04",
-            "downloads": 923860832,
-            "license": "MIT",
-            "stars": 27763,
-            "contributors": 1269,
-            "open_prs": 40,
-            "labels": []
-          }
-        },
-        "oxlint": {
-          "description": "Fast JavaScript/TypeScript linter written in Rust",
-          "url": "https://oxc.rs/docs/guide/usage/linter.html",
-          "execs": [
-            "oxlint"
-          ],
-          "version": "1.99.0",
-          "last_release": "2026-12-21",
-          "metrics": {
-            "first_release": "2023-06-27",
-            "downloads": 242822203,
-            "license": "MIT",
-            "stars": 23992,
-            "contributors": 524,
-            "open_prs": 597,
-            "labels": []
-          }
-        },
-        "prettier": {
-          "description": "Opinionated code formatter supporting many languages",
-          "url": "https://prettier.io/",
-          "execs": [
-            "prettier"
-          ],
-          "examples": [
-            {
-              "cmd": "bunx prettier --write .",
-              "description": "Format every supported file in the project"
-            }
-          ],
-          "version": "3.10.3",
-          "last_release": "2026-12-14",
-          "metrics": {
-            "first_release": "2017-01-10",
-            "downloads": 847367044,
-            "license": "MIT",
-            "stars": 52851,
-            "contributors": 886,
-            "open_prs": 401,
-            "labels": []
-          }
-        },
-        "standard": {
-          "description": "JavaScript style guide, linter, and formatter — zero config",
-          "url": "https://standardjs.com/",
-          "execs": [
-            "standard"
-          ],
-          "version": "17.1.2",
-          "last_release": "2024-09-13",
-          "metrics": {
-            "first_release": "2015-01-27",
-            "downloads": 2216108,
-            "license": "MIT",
-            "stars": 29434,
-            "contributors": 190,
-            "open_prs": 15,
-            "labels": [
-              "Quiet"
-            ]
-          }
-        }
-      }
+    "parcel": {
+     "description": "Zero-configuration build tool for the web",
+     "url": "https://parceljs.org/",
+     "execs": [
+      "parcel"
+     ],
+     "version": "2.16.4",
+     "last_release": "2026-02-02",
+     "metrics": {
+      "first_release": "2013-05-02",
+      "downloads": 1607035,
+      "license": "MIT",
+      "stars": 44032,
+      "contributors": 435,
+      "open_prs": 186,
+      "labels": []
+     }
     },
-    {
-      "name": "CSS & Styling Tools",
-      "slug": "css-and-styling-tools",
-      "tools": {
-        "autoprefixer": {
-          "description": "PostCSS plugin to parse CSS and add vendor prefixes",
-          "url": "https://github.com/postcss/autoprefixer",
-          "execs": [
-            "autoprefixer"
-          ],
-          "version": "10.7.1",
-          "last_release": "2026-11-27",
-          "metrics": {
-            "first_release": "2013-04-09",
-            "downloads": 355837700,
-            "license": "MIT",
-            "stars": 22191,
-            "contributors": 236,
-            "open_prs": 5,
-            "labels": []
-          }
-        },
-        "postcss-cli": {
-          "description": "Command line interface for PostCSS",
-          "url": "https://github.com/postcss/postcss-cli",
-          "execs": [
-            "postcss"
-          ],
-          "version": "12.0.0",
-          "last_release": "2026-09-04",
-          "metrics": {
-            "first_release": "2015-03-12",
-            "downloads": 6624978,
-            "license": "MIT",
-            "stars": 858,
-            "contributors": 53,
-            "open_prs": 2,
-            "labels": []
-          }
-        },
-        "sass": {
-          "description": "Reference implementation of Sass written in Dart",
-          "url": "https://sass-lang.com/",
-          "execs": [
-            "sass"
-          ],
-          "examples": [
-            {
-              "cmd": "bunx sass input.scss output.css",
-              "description": "Compile a Sass file to CSS"
-            }
-          ],
-          "version": "2.3.0",
-          "last_release": "2026-12-22",
-          "metrics": {
-            "first_release": "2017-06-06",
-            "downloads": 194573131,
-            "license": "MIT",
-            "stars": 4248,
-            "contributors": 75,
-            "open_prs": 19,
-            "labels": []
-          }
-        },
-        "stylelint": {
-          "description": "Modern, powerful linter that helps you avoid errors and enforce CSS conventions",
-          "url": "https://stylelint.io/",
-          "execs": [
-            "stylelint"
-          ],
-          "version": "18.2.0",
-          "last_release": "2026-12-02",
-          "metrics": {
-            "first_release": "2014-12-11",
-            "downloads": 65252513,
-            "license": "MIT",
-            "stars": 11585,
-            "contributors": 491,
-            "open_prs": 3,
-            "labels": []
-          }
-        },
-        "@tailwindcss/cli": {
-          "description": "Compile Tailwind CSS stylesheets with the official CLI",
-          "url": "https://tailwindcss.com/docs/installation/tailwind-cli",
-          "execs": [
-            "tailwindcss"
-          ],
-          "examples": [
-            {
-              "cmd": "bunx --package @tailwindcss/cli tailwindcss -i ./src/input.css -o ./dist/output.css",
-              "description": "Requires tailwindcss installed in the project and an input stylesheet importing it"
-            }
-          ],
-          "version": "4.3.5",
-          "last_release": "2026-11-06",
-          "metrics": {
-            "first_release": "2020-11-20",
-            "downloads": 21301578,
-            "license": "MIT",
-            "stars": 99291,
-            "contributors": 413,
-            "open_prs": 116,
-            "labels": []
-          }
-        }
-      }
+    "rollup": {
+     "description": "Next-generation module bundler for JavaScript libraries",
+     "url": "https://rollupjs.org/",
+     "execs": [
+      "rollup"
+     ],
+     "version": "5.2.1",
+     "last_release": "2026-12-22",
+     "metrics": {
+      "first_release": "2015-05-14",
+      "downloads": 733821208,
+      "license": "MIT",
+      "stars": 26344,
+      "contributors": 534,
+      "open_prs": 41,
+      "labels": []
+     }
     },
-    {
-      "name": "Database Tools",
-      "slug": "database-tools",
-      "tools": {
-        "drizzle-kit": {
-          "description": "CLI companion for Drizzle ORM — migrations and schema management",
-          "url": "https://orm.drizzle.team/",
-          "execs": [
-            "drizzle-kit"
-          ],
-          "version": "0.31.11",
-          "last_release": "2026-09-21",
-          "metrics": {
-            "first_release": "2021-09-10",
-            "downloads": 184701087,
-            "license": "MIT",
-            "stars": 36686,
-            "contributors": 137,
-            "open_prs": 679,
-            "labels": []
-          }
-        },
-        "knex": {
-          "description": "SQL query builder and migration tool for Node.js",
-          "url": "https://knexjs.org/",
-          "execs": [
-            "knex"
-          ],
-          "version": "3.3.0",
-          "last_release": "2026-06-26",
-          "metrics": {
-            "first_release": "2013-05-01",
-            "downloads": 30649185,
-            "license": "MIT",
-            "stars": 20324,
-            "contributors": 622,
-            "open_prs": 228,
-            "labels": []
-          }
-        },
-        "prisma": {
-          "description": "Next-generation Node.js and TypeScript ORM with a migration CLI",
-          "url": "https://www.prisma.io/",
-          "execs": [
-            "prisma"
-          ],
-          "examples": [
-            {
-              "cmd": "bunx prisma init",
-              "description": "Scaffold a new Prisma schema and .env"
-            },
-            {
-              "cmd": "bunx prisma migrate dev",
-              "description": "Create and apply a new development migration"
-            }
-          ],
-          "version": "8.0.1",
-          "last_release": "2026-12-22",
-          "metrics": {
-            "first_release": "2016-06-03",
-            "downloads": 111215811,
-            "license": "Apache-2.0",
-            "stars": 26,
-            "contributors": 17,
-            "open_prs": 12,
-            "labels": []
-          }
-        },
-        "sequelize-cli": {
-          "description": "Command-line interface for Sequelize ORM",
-          "url": "https://github.com/sequelize/cli",
-          "execs": [
-            "sequelize"
-          ],
-          "version": "6.6.5",
-          "last_release": "2026-01-05",
-          "metrics": {
-            "first_release": "2014-05-21",
-            "downloads": 6776818,
-            "license": "MIT",
-            "stars": 2552,
-            "contributors": 105,
-            "open_prs": 31,
-            "labels": []
-          }
-        }
-      }
+    "tsup": {
+     "description": "Bundle TypeScript libraries with zero config, powered by esbuild",
+     "url": "https://tsup.egoist.dev/",
+     "execs": [
+      "tsup"
+     ],
+     "version": "9.0.0",
+     "last_release": "2026-10-14",
+     "metrics": {
+      "first_release": "2020-05-10",
+      "downloads": 56385115,
+      "license": "MIT",
+      "stars": 11399,
+      "contributors": 103,
+      "open_prs": 52,
+      "labels": []
+     }
     },
-    {
-      "name": "Deployment & Hosting",
-      "slug": "deployment-and-hosting",
-      "tools": {
-        "firebase-tools": {
-          "description": "Firebase command-line interface",
-          "url": "https://github.com/firebase/firebase-tools",
-          "execs": [
-            "firebase"
-          ],
-          "version": "16.0.1",
-          "last_release": "2026-12-17",
-          "metrics": {
-            "first_release": "2014-01-15",
-            "downloads": 23194865,
-            "license": "MIT",
-            "stars": 4508,
-            "contributors": 412,
-            "open_prs": 693,
-            "labels": []
-          }
-        },
-        "netlify-cli": {
-          "description": "Netlify command-line tool for local development and deployment",
-          "url": "https://docs.netlify.com/cli/get-started/",
-          "execs": [
-            "netlify",
-            "ntl"
-          ],
-          "version": "27.33.0",
-          "last_release": "2026-12-21",
-          "metrics": {
-            "first_release": "2014-10-15",
-            "downloads": 2101105,
-            "license": "MIT",
-            "stars": 1944,
-            "contributors": 234,
-            "open_prs": 58,
-            "labels": []
-          }
-        },
-        "serverless": {
-          "description": "Build and deploy serverless applications to any cloud",
-          "url": "https://www.serverless.com/",
-          "execs": [
-            "serverless",
-            "sls"
-          ],
-          "version": "4.50.0",
-          "last_release": "2026-12-16",
-          "metrics": {
-            "first_release": "2015-11-09",
-            "downloads": 7341524,
-            "stars": 46932,
-            "contributors": 1248,
-            "open_prs": 116,
-            "labels": []
-          }
-        },
-        "sst": {
-          "description": "Build full-stack apps on your own infrastructure",
-          "url": "https://sst.dev/",
-          "execs": [
-            "sst"
-          ],
-          "version": "4.17.2",
-          "last_release": "2026-10-08",
-          "metrics": {
-            "first_release": "2016-12-29",
-            "downloads": 7914277,
-            "license": "MIT",
-            "stars": 26508,
-            "contributors": 298,
-            "open_prs": 126,
-            "labels": []
-          }
-        },
-        "vercel": {
-          "description": "Deploy and manage projects on the Vercel platform",
-          "url": "https://vercel.com/docs/cli",
-          "execs": [
-            "vercel",
-            "vc"
-          ],
-          "examples": [
-            {
-              "cmd": "bunx vercel",
-              "description": "Deploy the current directory to a preview URL"
-            }
-          ],
-          "version": "69.8.0",
-          "last_release": "2026-12-22",
-          "metrics": {
-            "first_release": "2020-03-03",
-            "downloads": 25465317,
-            "license": "Apache-2.0",
-            "stars": 16797,
-            "contributors": 456,
-            "open_prs": 456,
-            "labels": []
-          }
-        },
-        "wrangler": {
-          "description": "Command-line tool for building with Cloudflare Workers and Pages",
-          "url": "https://developers.cloudflare.com/workers/wrangler/",
-          "execs": [
-            "wrangler"
-          ],
-          "version": "4.177.0",
-          "last_release": "2026-12-22",
-          "metrics": {
-            "first_release": "2012-06-19",
-            "downloads": 223835627,
-            "license": "MIT OR Apache-2.0",
-            "stars": 4840,
-            "contributors": 663,
-            "open_prs": 162,
-            "labels": []
-          }
-        }
+    "vite": {
+     "description": "Next generation frontend tooling — instant dev server and optimized builds",
+     "url": "https://vitejs.dev/",
+     "execs": [
+      "vite"
+     ],
+     "examples": [
+      {
+       "cmd": "bunx vite",
+       "description": "Start the Vite dev server in the current project"
+      },
+      {
+       "cmd": "bunx vite build",
+       "description": "Produce a production build"
       }
+     ],
+     "version": "8.4.5",
+     "last_release": "2026-12-21",
+     "metrics": {
+      "first_release": "2020-04-21",
+      "downloads": 1290055723,
+      "license": "MIT",
+      "stars": 84918,
+      "contributors": 1411,
+      "open_prs": 386,
+      "shared_repo": true,
+      "labels": []
+     }
     },
-    {
-      "name": "Development Tools",
-      "slug": "development-tools",
-      "tools": {
-        "concurrently": {
-          "description": "Run multiple commands concurrently, with prefixed output",
-          "url": "https://github.com/open-cli-tools/concurrently",
-          "execs": [
-            "concurrently"
-          ],
-          "version": "10.1.0",
-          "last_release": "2026-12-02",
-          "metrics": {
-            "first_release": "2015-02-07",
-            "downloads": 128296294,
-            "license": "MIT",
-            "stars": 7877,
-            "contributors": 109,
-            "open_prs": 31,
-            "labels": []
-          }
-        },
-        "cross-env": {
-          "description": "Cross-platform utility for setting environment variables",
-          "url": "https://github.com/kentcdodds/cross-env",
-          "execs": [
-            "cross-env",
-            "cross-env-shell"
-          ],
-          "version": "10.1.0",
-          "last_release": "2025-09-29",
-          "metrics": {
-            "first_release": "2015-10-01",
-            "downloads": 162242115,
-            "license": "MIT",
-            "stars": 6518,
-            "contributors": 55,
-            "open_prs": 0,
-            "labels": [
-              "Quiet",
-              "Archived"
-            ]
-          }
-        },
-        "dotenv-cli": {
-          "description": "Run a command with environment variables loaded from a .env file",
-          "url": "https://github.com/entropitor/dotenv-cli",
-          "execs": [
-            "dotenv"
-          ],
-          "version": "11.1.0",
-          "last_release": "2026-10-28",
-          "metrics": {
-            "first_release": "2015-08-12",
-            "downloads": 42903694,
-            "license": "MIT",
-            "stars": 604,
-            "contributors": 36,
-            "open_prs": 2,
-            "labels": []
-          }
-        },
-        "nodemon": {
-          "description": "Automatically restart a Node.js app when files change",
-          "url": "https://nodemon.io/",
-          "execs": [
-            "nodemon"
-          ],
-          "version": "3.1.14",
-          "last_release": "2026-02-20",
-          "metrics": {
-            "first_release": "2011-02-03",
-            "downloads": 69673686,
-            "license": "MIT",
-            "stars": 26653,
-            "contributors": 183,
-            "open_prs": 14,
-            "labels": []
-          }
-        },
-        "npm-run-all": {
-          "description": "Run multiple npm-scripts in parallel or sequentially",
-          "url": "https://github.com/mysticatea/npm-run-all",
-          "execs": [
-            "npm-run-all",
-            "run-p",
-            "run-s"
-          ],
-          "version": "4.1.5",
-          "last_release": "2018-11-24",
-          "metrics": {
-            "first_release": "2015-03-24",
-            "downloads": 23782808,
-            "license": "MIT",
-            "stars": 5829,
-            "contributors": 22,
-            "open_prs": 13,
-            "labels": [
-              "Quiet"
-            ]
-          }
-        }
+    "@viktosou/bloodkit": {
+     "description": "Packages Blood code as WebAssembly npm modules with JS/TS bindings, ABI compatibility checks, Vite integration, and CI release validation",
+     "url": "https://github.com/z99wE/BloodKit",
+     "execs": [
+      "bloodkit"
+     ],
+     "examples": [
+      {
+       "cmd": "bunx @viktosou/bloodkit build",
+       "description": "Compile Blood source to a Wasm npm module with JS/TS bindings"
       }
-    },
-    {
-      "name": "Documentation",
-      "slug": "documentation",
-      "tools": {
-        "@11ty/eleventy": {
-          "description": "Simpler static site generator",
-          "url": "https://www.11ty.dev/",
-          "execs": [
-            "eleventy"
-          ],
-          "examples": [
-            {
-              "cmd": "bunx --package @11ty/eleventy eleventy --serve",
-              "description": "Build and serve an Eleventy site locally"
-            }
-          ],
-          "version": "3.2.0",
-          "last_release": "2026-12-23",
-          "metrics": {
-            "first_release": "2018-01-09",
-            "downloads": 1403989,
-            "license": "MIT",
-            "stars": 20104,
-            "contributors": 134,
-            "open_prs": 2,
-            "labels": []
-          }
-        },
-        "typedoc": {
-          "description": "API documentation generator for TypeScript projects",
-          "url": "https://typedoc.org/",
-          "execs": [
-            "typedoc"
-          ],
-          "version": "0.28.20",
-          "last_release": "2026-07-05",
-          "metrics": {
-            "first_release": "2014-05-24",
-            "downloads": 28156146,
-            "license": "Apache-2.0",
-            "stars": 8472,
-            "contributors": 263,
-            "open_prs": 27,
-            "labels": []
-          }
-        },
-        "vitepress": {
-          "description": "Vite-powered static site generator for technical documentation",
-          "url": "https://vitepress.dev/",
-          "execs": [
-            "vitepress"
-          ],
-          "examples": [
-            {
-              "cmd": "bunx vitepress init",
-              "description": "Scaffold a new VitePress documentation site"
-            }
-          ],
-          "version": "1.6.4",
-          "last_release": "2025-08-05",
-          "metrics": {
-            "first_release": "2020-04-30",
-            "downloads": 8408701,
-            "license": "MIT",
-            "stars": 18613,
-            "contributors": 446,
-            "open_prs": 147,
-            "labels": [
-              "Quiet"
-            ]
-          }
-        }
-      }
-    },
-    {
-      "name": "Frontend Frameworks & Tools",
-      "slug": "frontend-frameworks-and-tools",
-      "tools": {
-        "astro": {
-          "description": "All-in-one web framework for content-driven sites",
-          "url": "https://astro.build/",
-          "execs": [
-            "astro"
-          ],
-          "version": "7.5.3",
-          "last_release": "2026-12-21",
-          "metrics": {
-            "first_release": "2021-03-13",
-            "downloads": 56984665,
-            "license": "MIT",
-            "stars": 64828,
-            "contributors": 1302,
-            "open_prs": 123,
-            "shared_repo": true,
-            "labels": []
-          }
-        },
-        "create-astro": {
-          "description": "Scaffold a new Astro project",
-          "url": "https://docs.astro.build/en/install-and-setup/",
-          "execs": [
-            "create-astro"
-          ],
-          "version": "5.3.3",
-          "last_release": "2026-12-01",
-          "metrics": {
-            "first_release": "2021-04-27",
-            "downloads": 621892,
-            "license": "MIT",
-            "stars": 64828,
-            "contributors": 1302,
-            "open_prs": 123,
-            "shared_repo": true,
-            "labels": []
-          }
-        },
-        "next": {
-          "description": "The React Framework for production-grade applications",
-          "url": "https://nextjs.org/",
-          "execs": [
-            "next"
-          ],
-          "version": "16.5.3",
-          "last_release": "2026-12-17",
-          "metrics": {
-            "first_release": "2011-07-11",
-            "downloads": 390187932,
-            "license": "MIT",
-            "stars": 144149,
-            "contributors": 4210,
-            "open_prs": 3182,
-            "shared_repo": true,
-            "labels": []
-          }
-        },
-        "nuxi": {
-          "description": "Command-line interface for the Nuxt framework",
-          "url": "https://nuxt.com/docs/api/commands/",
-          "execs": [
-            "nuxi"
-          ],
-          "version": "4.2.0",
-          "last_release": "2026-12-15",
-          "metrics": {
-            "first_release": "2018-12-12",
-            "downloads": 1339229,
-            "license": "MIT",
-            "stars": 403,
-            "contributors": 118,
-            "open_prs": 13,
-            "labels": []
-          }
-        },
-        "sv": {
-          "description": "Official Svelte CLI — scaffold and manage SvelteKit projects",
-          "url": "https://svelte.dev/docs/cli/overview",
-          "execs": [
-            "sv"
-          ],
-          "examples": [
-            {
-              "cmd": "bunx sv create my-app",
-              "description": "Create a new SvelteKit project"
-            }
-          ],
-          "version": "1.12.1",
-          "last_release": "2026-12-21",
-          "metrics": {
-            "first_release": "2013-05-27",
-            "downloads": 860914,
-            "license": "MIT",
-            "stars": 517,
-            "contributors": 79,
-            "open_prs": 16,
-            "labels": []
-          }
-        },
-        "storybook": {
-          "description": "Build and document UI components in isolation",
-          "url": "https://storybook.js.org/",
-          "execs": [
-            "storybook"
-          ],
-          "version": "11.1.0",
-          "last_release": "2026-12-22",
-          "metrics": {
-            "first_release": "2016-04-04",
-            "downloads": 170946822,
-            "license": "MIT",
-            "stars": 92072,
-            "contributors": 2918,
-            "open_prs": 282,
-            "labels": []
-          }
-        }
-      }
-    },
-    {
-      "name": "Package Management",
-      "slug": "package-management",
-      "tools": {
-        "npkill": {
-          "description": "Find and remove node_modules directories to free disk space",
-          "url": "https://npkill.js.org/",
-          "execs": [
-            "npkill"
-          ],
-          "version": "1.0.0",
-          "last_release": "2026-11-12",
-          "metrics": {
-            "first_release": "2019-07-29",
-            "downloads": 83972,
-            "license": "MIT",
-            "stars": 9849,
-            "contributors": 38,
-            "open_prs": 8,
-            "labels": []
-          }
-        },
-        "npm-check": {
-          "description": "Check for outdated, incorrect and unused dependencies",
-          "url": "https://github.com/dylang/npm-check",
-          "execs": [
-            "npm-check"
-          ],
-          "version": "6.0.1",
-          "last_release": "2022-07-16",
-          "metrics": {
-            "first_release": "2014-06-09",
-            "downloads": 966224,
-            "license": "MIT",
-            "stars": 6630,
-            "contributors": 47,
-            "open_prs": 26,
-            "labels": [
-              "Quiet"
-            ]
-          }
-        },
-        "npm-check-updates": {
-          "description": "Upgrade package.json dependencies to the latest versions",
-          "url": "https://github.com/raineorshine/npm-check-updates",
-          "execs": [
-            "ncu",
-            "npm-check-updates"
-          ],
-          "examples": [
-            {
-              "cmd": "bunx npm-check-updates -u",
-              "description": "Upgrade all dependencies in package.json to the latest"
-            }
-          ],
-          "version": "23.1.1",
-          "last_release": "2026-10-10",
-          "metrics": {
-            "first_release": "2013-09-07",
-            "downloads": 4855727,
-            "license": "Apache-2.0",
-            "stars": 10333,
-            "contributors": 167,
-            "open_prs": 25,
-            "labels": []
-          }
-        },
-        "taze": {
-          "description": "Modern cli tool that keeps deps fresh",
-          "url": "https://github.com/antfu/taze",
-          "execs": [
-            "taze"
-          ],
-          "version": "21.4.0",
-          "last_release": "2026-12-22",
-          "metrics": {
-            "first_release": "2020-07-22",
-            "downloads": 675031,
-            "license": "MIT",
-            "stars": 4310,
-            "contributors": 88,
-            "open_prs": 5,
-            "labels": []
-          }
-        },
-        "knip": {
-          "description": "Find unused dependencies, files, and exports in JavaScript and TypeScript projects",
-          "url": "https://knip.dev/",
-          "execs": [
-            "knip",
-            "knip-bun"
-          ],
-          "examples": [
-            {
-              "cmd": "bunx knip --dependencies",
-              "description": "Analyze an existing project for unused dependencies; requires a supported Node 20.19+/22.12+ version"
-            }
-          ],
-          "version": "6.57.0",
-          "last_release": "2026-12-19",
-          "metrics": {
-            "first_release": "2022-10-09",
-            "downloads": 152189384,
-            "license": "ISC",
-            "stars": 12888,
-            "contributors": 391,
-            "open_prs": 18,
-            "labels": []
-          }
-        },
-        "publint": {
-          "description": "Check npm package exports and published files for compatibility problems",
-          "url": "https://publint.dev/",
-          "execs": [
-            "publint"
-          ],
-          "examples": [
-            {
-              "cmd": "bunx publint ./packages/my-library",
-              "description": "Lint an already-built library package; requires Node 18 or newer"
-            }
-          ],
-          "version": "0.3.25",
-          "last_release": "2026-10-01",
-          "metrics": {
-            "first_release": "2022-05-01",
-            "downloads": 12754545,
-            "license": "MIT",
-            "stars": 1311,
-            "contributors": 21,
-            "open_prs": 13,
-            "labels": []
-          }
-        }
-      }
-    },
-    {
-      "name": "API & HTTP Tools",
-      "slug": "api-and-http-tools",
-      "tools": {
-        "@openapitools/openapi-generator-cli": {
-          "description": "Generate API clients, server stubs, and documentation from OpenAPI specs",
-          "url": "https://openapi-generator.tech/",
-          "execs": [
-            "openapi-generator-cli"
-          ],
-          "examples": [
-            {
-              "cmd": "bunx --package @openapitools/openapi-generator-cli openapi-generator-cli generate -i spec.yaml -g typescript-axios -o ./client",
-              "description": "Generate a TypeScript Axios client from an OpenAPI spec"
-            }
-          ],
-          "version": "2.44.1",
-          "last_release": "2026-12-09",
-          "metrics": {
-            "first_release": "2018-11-25",
-            "downloads": 8956644,
-            "license": "Apache-2.0",
-            "stars": 1996,
-            "contributors": 48,
-            "open_prs": 23,
-            "labels": []
-          }
-        },
-        "json-server": {
-          "description": "Full fake REST API with zero coding in seconds",
-          "url": "https://github.com/typicode/json-server",
-          "execs": [
-            "json-server"
-          ],
-          "version": "1.0.0-beta.15",
-          "last_release": "2026-03-23",
-          "metrics": {
-            "first_release": "2013-12-03",
-            "downloads": 1729043,
-            "license": "MIT",
-            "stars": 75750,
-            "contributors": 96,
-            "open_prs": 114,
-            "labels": []
-          }
-        },
-        "newman": {
-          "description": "Command-line collection runner for Postman",
-          "url": "https://github.com/postmanlabs/newman",
-          "execs": [
-            "newman"
-          ],
-          "version": "6.2.3",
-          "last_release": "2026-10-09",
-          "metrics": {
-            "first_release": "2014-04-29",
-            "downloads": 3236228,
-            "license": "Apache-2.0",
-            "stars": 7291,
-            "contributors": 123,
-            "open_prs": 92,
-            "labels": []
-          }
-        },
-        "@redocly/cli": {
-          "description": "Lint and bundle OpenAPI descriptions with configurable validation rules",
-          "url": "https://redocly.com/docs/cli/",
-          "execs": [
-            "openapi",
-            "redocly"
-          ],
-          "examples": [
-            {
-              "cmd": "bunx --package @redocly/cli redocly lint --extends=minimal openapi.yml",
-              "description": "Validate using the minimal ruleset; requires a supported Node 20.19+/22.12+ version and npm 10+"
-            },
-            {
-              "cmd": "bunx --package @redocly/cli redocly bundle openapi.yml -o bundled.yml",
-              "description": "Bundle an OpenAPI description and its referenced files"
-            }
-          ],
-          "version": "2.98.0",
-          "last_release": "2026-12-21",
-          "metrics": {
-            "first_release": "2022-05-06",
-            "downloads": 22575789,
-            "license": "MIT",
-            "stars": 1574,
-            "contributors": 171,
-            "open_prs": 72,
-            "labels": []
-          }
-        }
-      }
-    },
-    {
-      "name": "Scaffolding & Generators",
-      "slug": "scaffolding-and-generators",
-      "tools": {
-        "create-next-app": {
-          "description": "Scaffold a new Next.js application with one command",
-          "url": "https://nextjs.org/docs/api-reference/create-next-app",
-          "execs": [
-            "create-next-app"
-          ],
-          "examples": [
-            {
-              "cmd": "bunx create-next-app@latest my-app",
-              "description": "Create a new Next.js project named my-app"
-            }
-          ],
-          "version": "16.5.3",
-          "last_release": "2026-12-17",
-          "metrics": {
-            "first_release": "2017-01-14",
-            "downloads": 2073832,
-            "license": "MIT",
-            "stars": 144149,
-            "contributors": 4210,
-            "open_prs": 3182,
-            "shared_repo": true,
-            "labels": []
-          }
-        },
-        "create-t3-app": {
-          "description": "Interactive CLI to start a typesafe Next.js app (the T3 Stack)",
-          "url": "https://create.t3.gg/",
-          "execs": [
-            "create-t3-app"
-          ],
-          "version": "7.40.0",
-          "last_release": "2025-11-05",
-          "metrics": {
-            "first_release": "2022-05-24",
-            "downloads": 6776,
-            "license": "MIT",
-            "stars": 29273,
-            "contributors": 361,
-            "open_prs": 60,
-            "labels": [
-              "Quiet"
-            ]
-          }
-        },
-        "create-vite": {
-          "description": "Scaffold a new Vite project from an interactive prompt",
-          "url": "https://vitejs.dev/guide/",
-          "execs": [
-            "create-vite"
-          ],
-          "version": "9.4.2",
-          "last_release": "2026-12-21",
-          "metrics": {
-            "first_release": "2020-07-08",
-            "downloads": 6893829,
-            "license": "MIT",
-            "stars": 84918,
-            "contributors": 1411,
-            "open_prs": 386,
-            "shared_repo": true,
-            "labels": []
-          }
-        },
-        "degit": {
-          "description": "Straightforward project scaffolding via git repository cloning",
-          "url": "https://github.com/Rich-Harris/degit",
-          "execs": [
-            "degit"
-          ],
-          "version": "3.10.1",
-          "last_release": "2026-10-21",
-          "metrics": {
-            "first_release": "2017-07-31",
-            "downloads": 3243851,
-            "license": "MIT",
-            "stars": 7968,
-            "contributors": 23,
-            "open_prs": 1,
-            "labels": []
-          }
-        },
-        "plop": {
-          "description": "Micro-generator framework for consistent code scaffolding",
-          "url": "https://plopjs.com/",
-          "execs": [
-            "plop"
-          ],
-          "version": "4.0.5",
-          "last_release": "2026-01-22",
-          "metrics": {
-            "first_release": "2014-10-09",
-            "downloads": 8632815,
-            "license": "MIT",
-            "stars": 7689,
-            "contributors": 92,
-            "open_prs": 34,
-            "labels": []
-          }
-        }
-      }
-    },
-    {
-      "name": "Security",
-      "slug": "security",
-      "tools": {
-        "audit-ci": {
-          "description": "Audit dependencies in CI and fail on high-severity vulnerabilities",
-          "url": "https://github.com/IBM/audit-ci",
-          "execs": [
-            "audit-ci"
-          ],
-          "version": "8.1.0",
-          "last_release": "2026-12-20",
-          "metrics": {
-            "first_release": "2018-11-15",
-            "downloads": 3182753,
-            "license": "Apache-2.0",
-            "stars": 300,
-            "contributors": 30,
-            "open_prs": 0,
-            "labels": []
-          }
-        },
-        "retire": {
-          "description": "Scanner detecting the use of JavaScript libraries with known vulnerabilities",
-          "url": "https://retirejs.github.io/retire.js/",
-          "execs": [
-            "retire"
-          ],
-          "version": "6.1.3",
-          "last_release": "2026-12-18",
-          "metrics": {
-            "first_release": "2013-10-29",
-            "downloads": 1406557,
-            "license": "Apache-2.0",
-            "stars": 4235,
-            "contributors": 108,
-            "open_prs": 4,
-            "labels": []
-          }
-        },
-        "snyk": {
-          "description": "Find, fix, and monitor vulnerabilities in open source dependencies",
-          "url": "https://snyk.io/",
-          "execs": [
-            "snyk"
-          ],
-          "version": "1.1310.0",
-          "last_release": "2026-12-18",
-          "metrics": {
-            "first_release": "2015-07-22",
-            "downloads": 3455692,
-            "license": "Apache-2.0",
-            "stars": 5732,
-            "contributors": 396,
-            "open_prs": 40,
-            "labels": []
-          }
-        }
-      }
-    },
-    {
-      "name": "Testing & Quality",
-      "slug": "testing-and-quality",
-      "tools": {
-        "cypress": {
-          "description": "End-to-end testing framework for anything that runs in a browser",
-          "url": "https://www.cypress.io/",
-          "execs": [
-            "cypress"
-          ],
-          "version": "16.7.0",
-          "last_release": "2026-12-22",
-          "metrics": {
-            "first_release": "2014-03-09",
-            "downloads": 32179547,
-            "license": "MIT",
-            "stars": 51108,
-            "contributors": 569,
-            "open_prs": 59,
-            "labels": []
-          }
-        },
-        "jest": {
-          "description": "Delightful JavaScript testing framework with a focus on simplicity",
-          "url": "https://jestjs.io/",
-          "execs": [
-            "jest"
-          ],
-          "version": "30.5.2",
-          "last_release": "2026-09-18",
-          "metrics": {
-            "first_release": "2012-02-22",
-            "downloads": 267158304,
-            "license": "MIT",
-            "stars": 45476,
-            "contributors": 1771,
-            "open_prs": 166,
-            "labels": []
-          }
-        },
-        "mocha": {
-          "description": "Feature-rich JavaScript test framework running on Node.js",
-          "url": "https://mochajs.org/",
-          "execs": [
-            "mocha"
-          ],
-          "version": "12.0.3",
-          "last_release": "2026-10-01",
-          "metrics": {
-            "first_release": "2011-11-08",
-            "downloads": 63036279,
-            "license": "MIT",
-            "stars": 22900,
-            "contributors": 628,
-            "open_prs": 67,
-            "labels": []
-          }
-        },
-        "playwright": {
-          "description": "Reliable end-to-end testing across all modern browsers",
-          "url": "https://playwright.dev/",
-          "execs": [
-            "playwright"
-          ],
-          "examples": [
-            {
-              "cmd": "bunx playwright install",
-              "description": "Install the browser binaries required by Playwright"
-            }
-          ],
-          "version": "1.66.1",
-          "last_release": "2026-12-17",
-          "metrics": {
-            "first_release": "2015-01-23",
-            "downloads": 808284173,
-            "license": "Apache-2.0",
-            "stars": 103227,
-            "contributors": 839,
-            "open_prs": 6,
-            "labels": []
-          }
-        },
-        "vitest": {
-          "description": "Blazing fast unit-test framework powered by Vite",
-          "url": "https://vitest.dev/",
-          "execs": [
-            "vitest"
-          ],
-          "version": "5.1.2",
-          "last_release": "2026-11-25",
-          "metrics": {
-            "first_release": "2021-12-03",
-            "downloads": 847670400,
-            "license": "MIT",
-            "stars": 17676,
-            "contributors": 854,
-            "open_prs": 39,
-            "labels": []
-          }
-        }
-      }
-    },
-    {
-      "name": "TypeScript Tools",
-      "slug": "typescript-tools",
-      "tools": {
-        "ts-node": {
-          "description": "TypeScript execution and REPL for Node.js",
-          "url": "https://typestrong.org/ts-node/",
-          "execs": [
-            "ts-node",
-            "ts-node-esm",
-            "ts-node-script",
-            "ts-node-transpile-only"
-          ],
-          "version": "10.9.2",
-          "last_release": "2023-12-08",
-          "metrics": {
-            "first_release": "2015-09-18",
-            "downloads": 257769954,
-            "license": "MIT",
-            "stars": 13116,
-            "contributors": 109,
-            "open_prs": 40,
-            "labels": [
-              "Quiet"
-            ]
-          }
-        },
-        "tsx": {
-          "description": "Run TypeScript and ESM files directly — drop-in node replacement",
-          "url": "https://tsx.is/",
-          "execs": [
-            "tsx"
-          ],
-          "version": "4.23.16",
-          "last_release": "2026-12-12",
-          "metrics": {
-            "first_release": "2015-08-20",
-            "downloads": 640213751,
-            "license": "MIT",
-            "stars": 12288,
-            "contributors": 59,
-            "open_prs": 49,
-            "labels": []
-          }
-        },
-        "typescript": {
-          "description": "TypeScript language compiler",
-          "url": "https://www.typescriptlang.org/",
-          "execs": [
-            "tsc"
-          ],
-          "examples": [
-            {
-              "cmd": "bunx --package typescript tsc --init",
-              "description": "Generate a tsconfig.json in the current directory"
-            }
-          ],
-          "version": "7.1.2",
-          "last_release": "2026-12-17",
-          "metrics": {
-            "first_release": "2012-10-01",
-            "downloads": 1983374346,
-            "license": "Apache-2.0",
-            "stars": 112180,
-            "contributors": 1115,
-            "open_prs": 364,
-            "labels": []
-          }
-        }
-      }
-    },
-    {
-      "name": "Performance & Monitoring",
-      "slug": "performance-and-monitoring",
-      "tools": {
-        "clinic": {
-          "description": "Diagnose Node.js performance issues with flame graphs and heap analysis",
-          "url": "https://clinicjs.org/",
-          "execs": [
-            "clinic"
-          ],
-          "version": "13.0.0",
-          "last_release": "2023-06-28",
-          "metrics": {
-            "first_release": "2017-07-31",
-            "downloads": 268893,
-            "license": "MIT",
-            "stars": 5943,
-            "contributors": 39,
-            "open_prs": 5,
-            "labels": [
-              "Quiet"
-            ]
-          }
-        },
-        "lighthouse": {
-          "description": "Automated tool for improving quality of web pages",
-          "url": "https://developer.chrome.com/docs/lighthouse/overview",
-          "execs": [
-            "lighthouse",
-            "chrome-debug",
-            "smokehouse"
-          ],
-          "examples": [
-            {
-              "cmd": "bunx lighthouse https://example.com --view",
-              "description": "Run an audit on a URL and open the report in the browser"
-            }
-          ],
-          "version": "13.9.1",
-          "last_release": "2026-12-19",
-          "metrics": {
-            "first_release": "2012-03-28",
-            "downloads": 36129551,
-            "license": "Apache-2.0",
-            "stars": 31416,
-            "contributors": 418,
-            "open_prs": 48,
-            "labels": []
-          }
-        },
-        "size-limit": {
-          "description": "Keep your JavaScript and CSS bundle size small",
-          "url": "https://github.com/ai/size-limit",
-          "execs": [
-            "size-limit"
-          ],
-          "version": "14.3.0",
-          "last_release": "2026-10-22",
-          "metrics": {
-            "first_release": "2017-06-26",
-            "downloads": 9715178,
-            "license": "MIT",
-            "stars": 7061,
-            "contributors": 106,
-            "open_prs": 2,
-            "labels": []
-          }
-        },
-        "webpack-bundle-analyzer": {
-          "description": "Visualize the size of webpack output files with an interactive treemap",
-          "url": "https://github.com/webpack-contrib/webpack-bundle-analyzer",
-          "execs": [
-            "webpack-bundle-analyzer"
-          ],
-          "version": "5.4.3",
-          "last_release": "2026-11-15",
-          "metrics": {
-            "first_release": "2016-10-21",
-            "downloads": 66694105,
-            "license": "MIT",
-            "stars": 12655,
-            "contributors": 96,
-            "open_prs": 10,
-            "labels": []
-          }
-        }
-      }
-    },
-    {
-      "name": "Utilities",
-      "slug": "utilities",
-      "tools": {
-        "http-server": {
-          "description": "Simple, zero-configuration command-line HTTP server",
-          "url": "https://github.com/http-party/http-server",
-          "execs": [
-            "http-server"
-          ],
-          "version": "14.1.1",
-          "last_release": "2022-05-31",
-          "metrics": {
-            "first_release": "2011-06-17",
-            "downloads": 37581439,
-            "license": "MIT",
-            "stars": 14244,
-            "contributors": 120,
-            "open_prs": 36,
-            "labels": [
-              "Quiet"
-            ]
-          }
-        },
-        "kill-port": {
-          "description": "Kill the process bound to a given port",
-          "url": "https://github.com/tiaanduplessis/kill-port",
-          "execs": [
-            "kill-port"
-          ],
-          "examples": [
-            {
-              "cmd": "bunx kill-port 3000",
-              "description": "Kill whatever process is listening on port 3000"
-            }
-          ],
-          "version": "2.0.1",
-          "last_release": "2022-06-21",
-          "metrics": {
-            "first_release": "2017-04-08",
-            "downloads": 11642864,
-            "license": "MIT",
-            "stars": 573,
-            "contributors": 12,
-            "open_prs": 6,
-            "labels": [
-              "Quiet"
-            ]
-          }
-        },
-        "localtunnel": {
-          "description": "Expose your localhost to the world for easy testing and sharing",
-          "url": "https://theboroer.github.io/localtunnel-www/",
-          "execs": [
-            "lt"
-          ],
-          "version": "2.0.2",
-          "last_release": "2021-09-18",
-          "metrics": {
-            "first_release": "2012-06-18",
-            "downloads": 3118243,
-            "license": "MIT",
-            "stars": 22507,
-            "contributors": 36,
-            "open_prs": 17,
-            "labels": [
-              "Quiet"
-            ]
-          }
-        },
-        "npkg": {
-          "description": "Legacy installer generator for Node.js applications; requires tar, Java, and Python to build installers, and Java to run them",
-          "url": "https://github.com/wearefractal/npkg",
-          "execs": [
-            "npkg"
-          ],
-          "version": "0.0.6",
-          "last_release": "2011-10-04",
-          "examples": [
-            {
-              "cmd": "bunx npkg ./my-app ./installers",
-              "description": "Generate installers from an application directory containing package.json; legacy tool, current-platform compatibility is unverified"
-            }
-          ],
-          "metrics": {
-            "first_release": "2011-10-04",
-            "downloads": 70,
-            "license": "MIT",
-            "stars": 53,
-            "contributors": 1,
-            "open_prs": 0,
-            "labels": [
-              "Quiet"
-            ]
-          }
-        },
-        "serve": {
-          "description": "Static file serving and directory listing",
-          "url": "https://github.com/vercel/serve",
-          "execs": [
-            "serve"
-          ],
-          "examples": [
-            {
-              "cmd": "bunx serve ./dist",
-              "description": "Serve the contents of a build directory over HTTP"
-            }
-          ],
-          "version": "14.2.8",
-          "last_release": "2026-11-13",
-          "metrics": {
-            "first_release": "2011-06-25",
-            "downloads": 21173619,
-            "license": "MIT",
-            "stars": 9922,
-            "contributors": 96,
-            "open_prs": 25,
-            "labels": []
-          }
-        }
-      }
-    },
-    {
-      "name": "Version Control & Git",
-      "slug": "version-control-and-git",
-      "tools": {
-        "commitizen": {
-          "description": "Create commits that follow a specified format — interactive CLI",
-          "url": "https://commitizen-tools.github.io/commitizen/",
-          "execs": [
-            "cz",
-            "git-cz",
-            "commitizen"
-          ],
-          "version": "6.1.0",
-          "last_release": "2026-12-11",
-          "metrics": {
-            "first_release": "2015-04-20",
-            "downloads": 9968349,
-            "license": "MIT",
-            "stars": 17503,
-            "contributors": 100,
-            "open_prs": 12,
-            "labels": []
-          }
-        },
-        "husky": {
-          "description": "Modern native Git hooks made easy",
-          "url": "https://typicode.github.io/husky/",
-          "execs": [
-            "husky"
-          ],
-          "version": "9.1.7",
-          "last_release": "2024-11-18",
-          "metrics": {
-            "first_release": "2014-06-09",
-            "downloads": 226939405,
-            "license": "MIT",
-            "stars": 35423,
-            "contributors": 134,
-            "open_prs": 33,
-            "labels": [
-              "Quiet"
-            ]
-          }
-        },
-        "lint-staged": {
-          "description": "Run linters against staged git files",
-          "url": "https://github.com/lint-staged/lint-staged",
-          "execs": [
-            "lint-staged"
-          ],
-          "version": "17.7.1",
-          "last_release": "2026-12-20",
-          "metrics": {
-            "first_release": "2016-01-15",
-            "downloads": 185210937,
-            "license": "MIT",
-            "stars": 14769,
-            "contributors": 169,
-            "open_prs": 2,
-            "labels": []
-          }
-        },
-        "semantic-release": {
-          "description": "Fully automated version management and package publishing",
-          "url": "https://semantic-release.gitbook.io/",
-          "execs": [
-            "semantic-release"
-          ],
-          "version": "26.0.3",
-          "last_release": "2026-12-18",
-          "metrics": {
-            "first_release": "2015-02-02",
-            "downloads": 18827669,
-            "license": "MIT",
-            "stars": 24244,
-            "contributors": 261,
-            "open_prs": 74,
-            "labels": []
-          }
-        }
-      }
-    },
-    {
-      "name": "Miscellaneous",
-      "slug": "miscellaneous",
-      "tools": {
-        "cowsay": {
-          "description": "Configurable talking cow (and other characters) for the terminal",
-          "url": "https://github.com/piuccio/cowsay",
-          "execs": [
-            "cowsay",
-            "cowthink"
-          ],
-          "examples": [
-            {
-              "cmd": "bunx cowsay Hello from bunx",
-              "description": "Print a cow saying a message"
-            }
-          ],
-          "version": "1.6.0",
-          "last_release": "2024-01-26",
-          "metrics": {
-            "first_release": "2012-11-22",
-            "downloads": 1551022,
-            "license": "MIT",
-            "stars": 1325,
-            "contributors": 27,
-            "open_prs": 6,
-            "labels": [
-              "Quiet"
-            ]
-          }
-        },
-        "figlet-cli": {
-          "description": "Create large ASCII text banners in the terminal",
-          "url": "https://github.com/patorjk/figlet-cli",
-          "execs": [
-            "figlet"
-          ],
-          "version": "0.3.0",
-          "last_release": "2025-04-12",
-          "metrics": {
-            "first_release": "2014-01-02",
-            "downloads": 11856,
-            "stars": 134,
-            "contributors": 5,
-            "open_prs": 2,
-            "labels": [
-              "Quiet"
-            ]
-          }
-        }
-      }
+     ]
     }
-  ]
+   }
+  },
+  {
+   "name": "Code Quality & Linters",
+   "slug": "code-quality-and-linters",
+   "tools": {
+    "@biomejs/biome": {
+     "description": "Fast formatter and linter for JavaScript, TypeScript, JSON and more",
+     "url": "https://biomejs.dev/",
+     "execs": [
+      "biome"
+     ],
+     "examples": [
+      {
+       "cmd": "bunx --package @biomejs/biome biome check .",
+       "description": "Lint and format the current project in one pass"
+      }
+     ],
+     "version": "2.6.12",
+     "last_release": "2026-12-22",
+     "metrics": {
+      "first_release": "2023-08-17",
+      "downloads": 131367619,
+      "license": "MIT OR Apache-2.0",
+      "stars": 26508,
+      "contributors": 842,
+      "open_prs": 273,
+      "labels": []
+     }
+    },
+    "eslint": {
+     "description": "Pluggable static analyzer for JavaScript and TypeScript",
+     "url": "https://eslint.org/",
+     "execs": [
+      "eslint"
+     ],
+     "version": "10.17.0",
+     "last_release": "2026-12-11",
+     "metrics": {
+      "first_release": "2013-07-04",
+      "downloads": 923860832,
+      "license": "MIT",
+      "stars": 27763,
+      "contributors": 1269,
+      "open_prs": 40,
+      "labels": []
+     }
+    },
+    "oxlint": {
+     "description": "Fast JavaScript/TypeScript linter written in Rust",
+     "url": "https://oxc.rs/docs/guide/usage/linter.html",
+     "execs": [
+      "oxlint"
+     ],
+     "version": "1.99.0",
+     "last_release": "2026-12-21",
+     "metrics": {
+      "first_release": "2023-06-27",
+      "downloads": 242822203,
+      "license": "MIT",
+      "stars": 23992,
+      "contributors": 524,
+      "open_prs": 597,
+      "labels": []
+     }
+    },
+    "prettier": {
+     "description": "Opinionated code formatter supporting many languages",
+     "url": "https://prettier.io/",
+     "execs": [
+      "prettier"
+     ],
+     "examples": [
+      {
+       "cmd": "bunx prettier --write .",
+       "description": "Format every supported file in the project"
+      }
+     ],
+     "version": "3.10.3",
+     "last_release": "2026-12-14",
+     "metrics": {
+      "first_release": "2017-01-10",
+      "downloads": 847367044,
+      "license": "MIT",
+      "stars": 52851,
+      "contributors": 886,
+      "open_prs": 401,
+      "labels": []
+     }
+    },
+    "standard": {
+     "description": "JavaScript style guide, linter, and formatter — zero config",
+     "url": "https://standardjs.com/",
+     "execs": [
+      "standard"
+     ],
+     "version": "17.1.2",
+     "last_release": "2024-09-13",
+     "metrics": {
+      "first_release": "2015-01-27",
+      "downloads": 2216108,
+      "license": "MIT",
+      "stars": 29434,
+      "contributors": 190,
+      "open_prs": 15,
+      "labels": [
+       "Quiet"
+      ]
+     }
+    }
+   }
+  },
+  {
+   "name": "CSS & Styling Tools",
+   "slug": "css-and-styling-tools",
+   "tools": {
+    "autoprefixer": {
+     "description": "PostCSS plugin to parse CSS and add vendor prefixes",
+     "url": "https://github.com/postcss/autoprefixer",
+     "execs": [
+      "autoprefixer"
+     ],
+     "version": "10.7.1",
+     "last_release": "2026-11-27",
+     "metrics": {
+      "first_release": "2013-04-09",
+      "downloads": 355837700,
+      "license": "MIT",
+      "stars": 22191,
+      "contributors": 236,
+      "open_prs": 5,
+      "labels": []
+     }
+    },
+    "postcss-cli": {
+     "description": "Command line interface for PostCSS",
+     "url": "https://github.com/postcss/postcss-cli",
+     "execs": [
+      "postcss"
+     ],
+     "version": "12.0.0",
+     "last_release": "2026-09-04",
+     "metrics": {
+      "first_release": "2015-03-12",
+      "downloads": 6624978,
+      "license": "MIT",
+      "stars": 858,
+      "contributors": 53,
+      "open_prs": 2,
+      "labels": []
+     }
+    },
+    "sass": {
+     "description": "Reference implementation of Sass written in Dart",
+     "url": "https://sass-lang.com/",
+     "execs": [
+      "sass"
+     ],
+     "examples": [
+      {
+       "cmd": "bunx sass input.scss output.css",
+       "description": "Compile a Sass file to CSS"
+      }
+     ],
+     "version": "2.3.0",
+     "last_release": "2026-12-22",
+     "metrics": {
+      "first_release": "2017-06-06",
+      "downloads": 194573131,
+      "license": "MIT",
+      "stars": 4248,
+      "contributors": 75,
+      "open_prs": 19,
+      "labels": []
+     }
+    },
+    "stylelint": {
+     "description": "Modern, powerful linter that helps you avoid errors and enforce CSS conventions",
+     "url": "https://stylelint.io/",
+     "execs": [
+      "stylelint"
+     ],
+     "version": "18.2.0",
+     "last_release": "2026-12-02",
+     "metrics": {
+      "first_release": "2014-12-11",
+      "downloads": 65252513,
+      "license": "MIT",
+      "stars": 11585,
+      "contributors": 491,
+      "open_prs": 3,
+      "labels": []
+     }
+    },
+    "@tailwindcss/cli": {
+     "description": "Compile Tailwind CSS stylesheets with the official CLI",
+     "url": "https://tailwindcss.com/docs/installation/tailwind-cli",
+     "execs": [
+      "tailwindcss"
+     ],
+     "examples": [
+      {
+       "cmd": "bunx --package @tailwindcss/cli tailwindcss -i ./src/input.css -o ./dist/output.css",
+       "description": "Requires tailwindcss installed in the project and an input stylesheet importing it"
+      }
+     ],
+     "version": "4.3.5",
+     "last_release": "2026-11-06",
+     "metrics": {
+      "first_release": "2020-11-20",
+      "downloads": 21301578,
+      "license": "MIT",
+      "stars": 99291,
+      "contributors": 413,
+      "open_prs": 116,
+      "labels": []
+     }
+    }
+   }
+  },
+  {
+   "name": "Database Tools",
+   "slug": "database-tools",
+   "tools": {
+    "drizzle-kit": {
+     "description": "CLI companion for Drizzle ORM — migrations and schema management",
+     "url": "https://orm.drizzle.team/",
+     "execs": [
+      "drizzle-kit"
+     ],
+     "version": "0.31.11",
+     "last_release": "2026-09-21",
+     "metrics": {
+      "first_release": "2021-09-10",
+      "downloads": 184701087,
+      "license": "MIT",
+      "stars": 36686,
+      "contributors": 137,
+      "open_prs": 679,
+      "labels": []
+     }
+    },
+    "knex": {
+     "description": "SQL query builder and migration tool for Node.js",
+     "url": "https://knexjs.org/",
+     "execs": [
+      "knex"
+     ],
+     "version": "3.3.0",
+     "last_release": "2026-06-26",
+     "metrics": {
+      "first_release": "2013-05-01",
+      "downloads": 30649185,
+      "license": "MIT",
+      "stars": 20324,
+      "contributors": 622,
+      "open_prs": 228,
+      "labels": []
+     }
+    },
+    "prisma": {
+     "description": "Next-generation Node.js and TypeScript ORM with a migration CLI",
+     "url": "https://www.prisma.io/",
+     "execs": [
+      "prisma"
+     ],
+     "examples": [
+      {
+       "cmd": "bunx prisma init",
+       "description": "Scaffold a new Prisma schema and .env"
+      },
+      {
+       "cmd": "bunx prisma migrate dev",
+       "description": "Create and apply a new development migration"
+      }
+     ],
+     "version": "8.0.1",
+     "last_release": "2026-12-22",
+     "metrics": {
+      "first_release": "2016-06-03",
+      "downloads": 111215811,
+      "license": "Apache-2.0",
+      "stars": 26,
+      "contributors": 17,
+      "open_prs": 12,
+      "labels": []
+     }
+    },
+    "sequelize-cli": {
+     "description": "Command-line interface for Sequelize ORM",
+     "url": "https://github.com/sequelize/cli",
+     "execs": [
+      "sequelize"
+     ],
+     "version": "6.6.5",
+     "last_release": "2026-01-05",
+     "metrics": {
+      "first_release": "2014-05-21",
+      "downloads": 6776818,
+      "license": "MIT",
+      "stars": 2552,
+      "contributors": 105,
+      "open_prs": 31,
+      "labels": []
+     }
+    }
+   }
+  },
+  {
+   "name": "Deployment & Hosting",
+   "slug": "deployment-and-hosting",
+   "tools": {
+    "firebase-tools": {
+     "description": "Firebase command-line interface",
+     "url": "https://github.com/firebase/firebase-tools",
+     "execs": [
+      "firebase"
+     ],
+     "version": "16.0.1",
+     "last_release": "2026-12-17",
+     "metrics": {
+      "first_release": "2014-01-15",
+      "downloads": 23194865,
+      "license": "MIT",
+      "stars": 4508,
+      "contributors": 412,
+      "open_prs": 693,
+      "labels": []
+     }
+    },
+    "netlify-cli": {
+     "description": "Netlify command-line tool for local development and deployment",
+     "url": "https://docs.netlify.com/cli/get-started/",
+     "execs": [
+      "netlify",
+      "ntl"
+     ],
+     "version": "27.33.0",
+     "last_release": "2026-12-21",
+     "metrics": {
+      "first_release": "2014-10-15",
+      "downloads": 2101105,
+      "license": "MIT",
+      "stars": 1944,
+      "contributors": 234,
+      "open_prs": 58,
+      "labels": []
+     }
+    },
+    "serverless": {
+     "description": "Build and deploy serverless applications to any cloud",
+     "url": "https://www.serverless.com/",
+     "execs": [
+      "serverless",
+      "sls"
+     ],
+     "version": "4.50.0",
+     "last_release": "2026-12-16",
+     "metrics": {
+      "first_release": "2015-11-09",
+      "downloads": 7341524,
+      "stars": 46932,
+      "contributors": 1248,
+      "open_prs": 116,
+      "labels": []
+     }
+    },
+    "sst": {
+     "description": "Build full-stack apps on your own infrastructure",
+     "url": "https://sst.dev/",
+     "execs": [
+      "sst"
+     ],
+     "version": "4.17.2",
+     "last_release": "2026-10-08",
+     "metrics": {
+      "first_release": "2016-12-29",
+      "downloads": 7914277,
+      "license": "MIT",
+      "stars": 26508,
+      "contributors": 298,
+      "open_prs": 126,
+      "labels": []
+     }
+    },
+    "vercel": {
+     "description": "Deploy and manage projects on the Vercel platform",
+     "url": "https://vercel.com/docs/cli",
+     "execs": [
+      "vercel",
+      "vc"
+     ],
+     "examples": [
+      {
+       "cmd": "bunx vercel",
+       "description": "Deploy the current directory to a preview URL"
+      }
+     ],
+     "version": "69.8.0",
+     "last_release": "2026-12-22",
+     "metrics": {
+      "first_release": "2020-03-03",
+      "downloads": 25465317,
+      "license": "Apache-2.0",
+      "stars": 16797,
+      "contributors": 456,
+      "open_prs": 456,
+      "labels": []
+     }
+    },
+    "wrangler": {
+     "description": "Command-line tool for building with Cloudflare Workers and Pages",
+     "url": "https://developers.cloudflare.com/workers/wrangler/",
+     "execs": [
+      "wrangler"
+     ],
+     "version": "4.177.0",
+     "last_release": "2026-12-22",
+     "metrics": {
+      "first_release": "2012-06-19",
+      "downloads": 223835627,
+      "license": "MIT OR Apache-2.0",
+      "stars": 4840,
+      "contributors": 663,
+      "open_prs": 162,
+      "labels": []
+     }
+    }
+   }
+  },
+  {
+   "name": "Development Tools",
+   "slug": "development-tools",
+   "tools": {
+    "concurrently": {
+     "description": "Run multiple commands concurrently, with prefixed output",
+     "url": "https://github.com/open-cli-tools/concurrently",
+     "execs": [
+      "concurrently"
+     ],
+     "version": "10.1.0",
+     "last_release": "2026-12-02",
+     "metrics": {
+      "first_release": "2015-02-07",
+      "downloads": 128296294,
+      "license": "MIT",
+      "stars": 7877,
+      "contributors": 109,
+      "open_prs": 31,
+      "labels": []
+     }
+    },
+    "cross-env": {
+     "description": "Cross-platform utility for setting environment variables",
+     "url": "https://github.com/kentcdodds/cross-env",
+     "execs": [
+      "cross-env",
+      "cross-env-shell"
+     ],
+     "version": "10.1.0",
+     "last_release": "2025-09-29",
+     "metrics": {
+      "first_release": "2015-10-01",
+      "downloads": 162242115,
+      "license": "MIT",
+      "stars": 6518,
+      "contributors": 55,
+      "open_prs": 0,
+      "labels": [
+       "Quiet",
+       "Archived"
+      ]
+     }
+    },
+    "dotenv-cli": {
+     "description": "Run a command with environment variables loaded from a .env file",
+     "url": "https://github.com/entropitor/dotenv-cli",
+     "execs": [
+      "dotenv"
+     ],
+     "version": "11.1.0",
+     "last_release": "2026-10-28",
+     "metrics": {
+      "first_release": "2015-08-12",
+      "downloads": 42903694,
+      "license": "MIT",
+      "stars": 604,
+      "contributors": 36,
+      "open_prs": 2,
+      "labels": []
+     }
+    },
+    "nodemon": {
+     "description": "Automatically restart a Node.js app when files change",
+     "url": "https://nodemon.io/",
+     "execs": [
+      "nodemon"
+     ],
+     "version": "3.1.14",
+     "last_release": "2026-02-20",
+     "metrics": {
+      "first_release": "2011-02-03",
+      "downloads": 69673686,
+      "license": "MIT",
+      "stars": 26653,
+      "contributors": 183,
+      "open_prs": 14,
+      "labels": []
+     }
+    },
+    "npm-run-all": {
+     "description": "Run multiple npm-scripts in parallel or sequentially",
+     "url": "https://github.com/mysticatea/npm-run-all",
+     "execs": [
+      "npm-run-all",
+      "run-p",
+      "run-s"
+     ],
+     "version": "4.1.5",
+     "last_release": "2018-11-24",
+     "metrics": {
+      "first_release": "2015-03-24",
+      "downloads": 23782808,
+      "license": "MIT",
+      "stars": 5829,
+      "contributors": 22,
+      "open_prs": 13,
+      "labels": [
+       "Quiet"
+      ]
+     }
+    }
+   }
+  },
+  {
+   "name": "Documentation",
+   "slug": "documentation",
+   "tools": {
+    "@11ty/eleventy": {
+     "description": "Simpler static site generator",
+     "url": "https://www.11ty.dev/",
+     "execs": [
+      "eleventy"
+     ],
+     "examples": [
+      {
+       "cmd": "bunx --package @11ty/eleventy eleventy --serve",
+       "description": "Build and serve an Eleventy site locally"
+      }
+     ],
+     "version": "3.2.0",
+     "last_release": "2026-12-23",
+     "metrics": {
+      "first_release": "2018-01-09",
+      "downloads": 1403989,
+      "license": "MIT",
+      "stars": 20104,
+      "contributors": 134,
+      "open_prs": 2,
+      "labels": []
+     }
+    },
+    "typedoc": {
+     "description": "API documentation generator for TypeScript projects",
+     "url": "https://typedoc.org/",
+     "execs": [
+      "typedoc"
+     ],
+     "version": "0.28.20",
+     "last_release": "2026-07-05",
+     "metrics": {
+      "first_release": "2014-05-24",
+      "downloads": 28156146,
+      "license": "Apache-2.0",
+      "stars": 8472,
+      "contributors": 263,
+      "open_prs": 27,
+      "labels": []
+     }
+    },
+    "vitepress": {
+     "description": "Vite-powered static site generator for technical documentation",
+     "url": "https://vitepress.dev/",
+     "execs": [
+      "vitepress"
+     ],
+     "examples": [
+      {
+       "cmd": "bunx vitepress init",
+       "description": "Scaffold a new VitePress documentation site"
+      }
+     ],
+     "version": "1.6.4",
+     "last_release": "2025-08-05",
+     "metrics": {
+      "first_release": "2020-04-30",
+      "downloads": 8408701,
+      "license": "MIT",
+      "stars": 18613,
+      "contributors": 446,
+      "open_prs": 147,
+      "labels": [
+       "Quiet"
+      ]
+     }
+    }
+   }
+  },
+  {
+   "name": "Frontend Frameworks & Tools",
+   "slug": "frontend-frameworks-and-tools",
+   "tools": {
+    "astro": {
+     "description": "All-in-one web framework for content-driven sites",
+     "url": "https://astro.build/",
+     "execs": [
+      "astro"
+     ],
+     "version": "7.5.3",
+     "last_release": "2026-12-21",
+     "metrics": {
+      "first_release": "2021-03-13",
+      "downloads": 56984665,
+      "license": "MIT",
+      "stars": 64828,
+      "contributors": 1302,
+      "open_prs": 123,
+      "shared_repo": true,
+      "labels": []
+     }
+    },
+    "create-astro": {
+     "description": "Scaffold a new Astro project",
+     "url": "https://docs.astro.build/en/install-and-setup/",
+     "execs": [
+      "create-astro"
+     ],
+     "version": "5.3.3",
+     "last_release": "2026-12-01",
+     "metrics": {
+      "first_release": "2021-04-27",
+      "downloads": 621892,
+      "license": "MIT",
+      "stars": 64828,
+      "contributors": 1302,
+      "open_prs": 123,
+      "shared_repo": true,
+      "labels": []
+     }
+    },
+    "next": {
+     "description": "The React Framework for production-grade applications",
+     "url": "https://nextjs.org/",
+     "execs": [
+      "next"
+     ],
+     "version": "16.5.3",
+     "last_release": "2026-12-17",
+     "metrics": {
+      "first_release": "2011-07-11",
+      "downloads": 390187932,
+      "license": "MIT",
+      "stars": 144149,
+      "contributors": 4210,
+      "open_prs": 3182,
+      "shared_repo": true,
+      "labels": []
+     }
+    },
+    "nuxi": {
+     "description": "Command-line interface for the Nuxt framework",
+     "url": "https://nuxt.com/docs/api/commands/",
+     "execs": [
+      "nuxi"
+     ],
+     "version": "4.2.0",
+     "last_release": "2026-12-15",
+     "metrics": {
+      "first_release": "2018-12-12",
+      "downloads": 1339229,
+      "license": "MIT",
+      "stars": 403,
+      "contributors": 118,
+      "open_prs": 13,
+      "labels": []
+     }
+    },
+    "sv": {
+     "description": "Official Svelte CLI — scaffold and manage SvelteKit projects",
+     "url": "https://svelte.dev/docs/cli/overview",
+     "execs": [
+      "sv"
+     ],
+     "examples": [
+      {
+       "cmd": "bunx sv create my-app",
+       "description": "Create a new SvelteKit project"
+      }
+     ],
+     "version": "1.12.1",
+     "last_release": "2026-12-21",
+     "metrics": {
+      "first_release": "2013-05-27",
+      "downloads": 860914,
+      "license": "MIT",
+      "stars": 517,
+      "contributors": 79,
+      "open_prs": 16,
+      "labels": []
+     }
+    },
+    "storybook": {
+     "description": "Build and document UI components in isolation",
+     "url": "https://storybook.js.org/",
+     "execs": [
+      "storybook"
+     ],
+     "version": "11.1.0",
+     "last_release": "2026-12-22",
+     "metrics": {
+      "first_release": "2016-04-04",
+      "downloads": 170946822,
+      "license": "MIT",
+      "stars": 92072,
+      "contributors": 2918,
+      "open_prs": 282,
+      "labels": []
+     }
+    }
+   }
+  },
+  {
+   "name": "Package Management",
+   "slug": "package-management",
+   "tools": {
+    "npkill": {
+     "description": "Find and remove node_modules directories to free disk space",
+     "url": "https://npkill.js.org/",
+     "execs": [
+      "npkill"
+     ],
+     "version": "1.0.0",
+     "last_release": "2026-11-12",
+     "metrics": {
+      "first_release": "2019-07-29",
+      "downloads": 83972,
+      "license": "MIT",
+      "stars": 9849,
+      "contributors": 38,
+      "open_prs": 8,
+      "labels": []
+     }
+    },
+    "npm-check": {
+     "description": "Check for outdated, incorrect and unused dependencies",
+     "url": "https://github.com/dylang/npm-check",
+     "execs": [
+      "npm-check"
+     ],
+     "version": "6.0.1",
+     "last_release": "2022-07-16",
+     "metrics": {
+      "first_release": "2014-06-09",
+      "downloads": 966224,
+      "license": "MIT",
+      "stars": 6630,
+      "contributors": 47,
+      "open_prs": 26,
+      "labels": [
+       "Quiet"
+      ]
+     }
+    },
+    "npm-check-updates": {
+     "description": "Upgrade package.json dependencies to the latest versions",
+     "url": "https://github.com/raineorshine/npm-check-updates",
+     "execs": [
+      "ncu",
+      "npm-check-updates"
+     ],
+     "examples": [
+      {
+       "cmd": "bunx npm-check-updates -u",
+       "description": "Upgrade all dependencies in package.json to the latest"
+      }
+     ],
+     "version": "23.1.1",
+     "last_release": "2026-10-10",
+     "metrics": {
+      "first_release": "2013-09-07",
+      "downloads": 4855727,
+      "license": "Apache-2.0",
+      "stars": 10333,
+      "contributors": 167,
+      "open_prs": 25,
+      "labels": []
+     }
+    },
+    "taze": {
+     "description": "Modern cli tool that keeps deps fresh",
+     "url": "https://github.com/antfu/taze",
+     "execs": [
+      "taze"
+     ],
+     "version": "21.4.0",
+     "last_release": "2026-12-22",
+     "metrics": {
+      "first_release": "2020-07-22",
+      "downloads": 675031,
+      "license": "MIT",
+      "stars": 4310,
+      "contributors": 88,
+      "open_prs": 5,
+      "labels": []
+     }
+    },
+    "knip": {
+     "description": "Find unused dependencies, files, and exports in JavaScript and TypeScript projects",
+     "url": "https://knip.dev/",
+     "execs": [
+      "knip",
+      "knip-bun"
+     ],
+     "examples": [
+      {
+       "cmd": "bunx knip --dependencies",
+       "description": "Analyze an existing project for unused dependencies; requires a supported Node 20.19+/22.12+ version"
+      }
+     ],
+     "version": "6.57.0",
+     "last_release": "2026-12-19",
+     "metrics": {
+      "first_release": "2022-10-09",
+      "downloads": 152189384,
+      "license": "ISC",
+      "stars": 12888,
+      "contributors": 391,
+      "open_prs": 18,
+      "labels": []
+     }
+    },
+    "publint": {
+     "description": "Check npm package exports and published files for compatibility problems",
+     "url": "https://publint.dev/",
+     "execs": [
+      "publint"
+     ],
+     "examples": [
+      {
+       "cmd": "bunx publint ./packages/my-library",
+       "description": "Lint an already-built library package; requires Node 18 or newer"
+      }
+     ],
+     "version": "0.3.25",
+     "last_release": "2026-10-01",
+     "metrics": {
+      "first_release": "2022-05-01",
+      "downloads": 12754545,
+      "license": "MIT",
+      "stars": 1311,
+      "contributors": 21,
+      "open_prs": 13,
+      "labels": []
+     }
+    }
+   }
+  },
+  {
+   "name": "API & HTTP Tools",
+   "slug": "api-and-http-tools",
+   "tools": {
+    "@openapitools/openapi-generator-cli": {
+     "description": "Generate API clients, server stubs, and documentation from OpenAPI specs",
+     "url": "https://openapi-generator.tech/",
+     "execs": [
+      "openapi-generator-cli"
+     ],
+     "examples": [
+      {
+       "cmd": "bunx --package @openapitools/openapi-generator-cli openapi-generator-cli generate -i spec.yaml -g typescript-axios -o ./client",
+       "description": "Generate a TypeScript Axios client from an OpenAPI spec"
+      }
+     ],
+     "version": "2.44.1",
+     "last_release": "2026-12-09",
+     "metrics": {
+      "first_release": "2018-11-25",
+      "downloads": 8956644,
+      "license": "Apache-2.0",
+      "stars": 1996,
+      "contributors": 48,
+      "open_prs": 23,
+      "labels": []
+     }
+    },
+    "json-server": {
+     "description": "Full fake REST API with zero coding in seconds",
+     "url": "https://github.com/typicode/json-server",
+     "execs": [
+      "json-server"
+     ],
+     "version": "1.0.0-beta.15",
+     "last_release": "2026-03-23",
+     "metrics": {
+      "first_release": "2013-12-03",
+      "downloads": 1729043,
+      "license": "MIT",
+      "stars": 75750,
+      "contributors": 96,
+      "open_prs": 114,
+      "labels": []
+     }
+    },
+    "newman": {
+     "description": "Command-line collection runner for Postman",
+     "url": "https://github.com/postmanlabs/newman",
+     "execs": [
+      "newman"
+     ],
+     "version": "6.2.3",
+     "last_release": "2026-10-09",
+     "metrics": {
+      "first_release": "2014-04-29",
+      "downloads": 3236228,
+      "license": "Apache-2.0",
+      "stars": 7291,
+      "contributors": 123,
+      "open_prs": 92,
+      "labels": []
+     }
+    },
+    "@redocly/cli": {
+     "description": "Lint and bundle OpenAPI descriptions with configurable validation rules",
+     "url": "https://redocly.com/docs/cli/",
+     "execs": [
+      "openapi",
+      "redocly"
+     ],
+     "examples": [
+      {
+       "cmd": "bunx --package @redocly/cli redocly lint --extends=minimal openapi.yml",
+       "description": "Validate using the minimal ruleset; requires a supported Node 20.19+/22.12+ version and npm 10+"
+      },
+      {
+       "cmd": "bunx --package @redocly/cli redocly bundle openapi.yml -o bundled.yml",
+       "description": "Bundle an OpenAPI description and its referenced files"
+      }
+     ],
+     "version": "2.98.0",
+     "last_release": "2026-12-21",
+     "metrics": {
+      "first_release": "2022-05-06",
+      "downloads": 22575789,
+      "license": "MIT",
+      "stars": 1574,
+      "contributors": 171,
+      "open_prs": 72,
+      "labels": []
+     }
+    }
+   }
+  },
+  {
+   "name": "Scaffolding & Generators",
+   "slug": "scaffolding-and-generators",
+   "tools": {
+    "create-next-app": {
+     "description": "Scaffold a new Next.js application with one command",
+     "url": "https://nextjs.org/docs/api-reference/create-next-app",
+     "execs": [
+      "create-next-app"
+     ],
+     "examples": [
+      {
+       "cmd": "bunx create-next-app@latest my-app",
+       "description": "Create a new Next.js project named my-app"
+      }
+     ],
+     "version": "16.5.3",
+     "last_release": "2026-12-17",
+     "metrics": {
+      "first_release": "2017-01-14",
+      "downloads": 2073832,
+      "license": "MIT",
+      "stars": 144149,
+      "contributors": 4210,
+      "open_prs": 3182,
+      "shared_repo": true,
+      "labels": []
+     }
+    },
+    "create-t3-app": {
+     "description": "Interactive CLI to start a typesafe Next.js app (the T3 Stack)",
+     "url": "https://create.t3.gg/",
+     "execs": [
+      "create-t3-app"
+     ],
+     "version": "7.40.0",
+     "last_release": "2025-11-05",
+     "metrics": {
+      "first_release": "2022-05-24",
+      "downloads": 6776,
+      "license": "MIT",
+      "stars": 29273,
+      "contributors": 361,
+      "open_prs": 60,
+      "labels": [
+       "Quiet"
+      ]
+     }
+    },
+    "create-vite": {
+     "description": "Scaffold a new Vite project from an interactive prompt",
+     "url": "https://vitejs.dev/guide/",
+     "execs": [
+      "create-vite"
+     ],
+     "version": "9.4.2",
+     "last_release": "2026-12-21",
+     "metrics": {
+      "first_release": "2020-07-08",
+      "downloads": 6893829,
+      "license": "MIT",
+      "stars": 84918,
+      "contributors": 1411,
+      "open_prs": 386,
+      "shared_repo": true,
+      "labels": []
+     }
+    },
+    "degit": {
+     "description": "Straightforward project scaffolding via git repository cloning",
+     "url": "https://github.com/Rich-Harris/degit",
+     "execs": [
+      "degit"
+     ],
+     "version": "3.10.1",
+     "last_release": "2026-10-21",
+     "metrics": {
+      "first_release": "2017-07-31",
+      "downloads": 3243851,
+      "license": "MIT",
+      "stars": 7968,
+      "contributors": 23,
+      "open_prs": 1,
+      "labels": []
+     }
+    },
+    "plop": {
+     "description": "Micro-generator framework for consistent code scaffolding",
+     "url": "https://plopjs.com/",
+     "execs": [
+      "plop"
+     ],
+     "version": "4.0.5",
+     "last_release": "2026-01-22",
+     "metrics": {
+      "first_release": "2014-10-09",
+      "downloads": 8632815,
+      "license": "MIT",
+      "stars": 7689,
+      "contributors": 92,
+      "open_prs": 34,
+      "labels": []
+     }
+    }
+   }
+  },
+  {
+   "name": "Security",
+   "slug": "security",
+   "tools": {
+    "audit-ci": {
+     "description": "Audit dependencies in CI and fail on high-severity vulnerabilities",
+     "url": "https://github.com/IBM/audit-ci",
+     "execs": [
+      "audit-ci"
+     ],
+     "version": "8.1.0",
+     "last_release": "2026-12-20",
+     "metrics": {
+      "first_release": "2018-11-15",
+      "downloads": 3182753,
+      "license": "Apache-2.0",
+      "stars": 300,
+      "contributors": 30,
+      "open_prs": 0,
+      "labels": []
+     }
+    },
+    "retire": {
+     "description": "Scanner detecting the use of JavaScript libraries with known vulnerabilities",
+     "url": "https://retirejs.github.io/retire.js/",
+     "execs": [
+      "retire"
+     ],
+     "version": "6.1.3",
+     "last_release": "2026-12-18",
+     "metrics": {
+      "first_release": "2013-10-29",
+      "downloads": 1406557,
+      "license": "Apache-2.0",
+      "stars": 4235,
+      "contributors": 108,
+      "open_prs": 4,
+      "labels": []
+     }
+    },
+    "snyk": {
+     "description": "Find, fix, and monitor vulnerabilities in open source dependencies",
+     "url": "https://snyk.io/",
+     "execs": [
+      "snyk"
+     ],
+     "version": "1.1310.0",
+     "last_release": "2026-12-18",
+     "metrics": {
+      "first_release": "2015-07-22",
+      "downloads": 3455692,
+      "license": "Apache-2.0",
+      "stars": 5732,
+      "contributors": 396,
+      "open_prs": 40,
+      "labels": []
+     }
+    }
+   }
+  },
+  {
+   "name": "Testing & Quality",
+   "slug": "testing-and-quality",
+   "tools": {
+    "cypress": {
+     "description": "End-to-end testing framework for anything that runs in a browser",
+     "url": "https://www.cypress.io/",
+     "execs": [
+      "cypress"
+     ],
+     "version": "16.7.0",
+     "last_release": "2026-12-22",
+     "metrics": {
+      "first_release": "2014-03-09",
+      "downloads": 32179547,
+      "license": "MIT",
+      "stars": 51108,
+      "contributors": 569,
+      "open_prs": 59,
+      "labels": []
+     }
+    },
+    "jest": {
+     "description": "Delightful JavaScript testing framework with a focus on simplicity",
+     "url": "https://jestjs.io/",
+     "execs": [
+      "jest"
+     ],
+     "version": "30.5.2",
+     "last_release": "2026-09-18",
+     "metrics": {
+      "first_release": "2012-02-22",
+      "downloads": 267158304,
+      "license": "MIT",
+      "stars": 45476,
+      "contributors": 1771,
+      "open_prs": 166,
+      "labels": []
+     }
+    },
+    "mocha": {
+     "description": "Feature-rich JavaScript test framework running on Node.js",
+     "url": "https://mochajs.org/",
+     "execs": [
+      "mocha"
+     ],
+     "version": "12.0.3",
+     "last_release": "2026-10-01",
+     "metrics": {
+      "first_release": "2011-11-08",
+      "downloads": 63036279,
+      "license": "MIT",
+      "stars": 22900,
+      "contributors": 628,
+      "open_prs": 67,
+      "labels": []
+     }
+    },
+    "playwright": {
+     "description": "Reliable end-to-end testing across all modern browsers",
+     "url": "https://playwright.dev/",
+     "execs": [
+      "playwright"
+     ],
+     "examples": [
+      {
+       "cmd": "bunx playwright install",
+       "description": "Install the browser binaries required by Playwright"
+      }
+     ],
+     "version": "1.66.1",
+     "last_release": "2026-12-17",
+     "metrics": {
+      "first_release": "2015-01-23",
+      "downloads": 808284173,
+      "license": "Apache-2.0",
+      "stars": 103227,
+      "contributors": 839,
+      "open_prs": 6,
+      "labels": []
+     }
+    },
+    "vitest": {
+     "description": "Blazing fast unit-test framework powered by Vite",
+     "url": "https://vitest.dev/",
+     "execs": [
+      "vitest"
+     ],
+     "version": "5.1.2",
+     "last_release": "2026-11-25",
+     "metrics": {
+      "first_release": "2021-12-03",
+      "downloads": 847670400,
+      "license": "MIT",
+      "stars": 17676,
+      "contributors": 854,
+      "open_prs": 39,
+      "labels": []
+     }
+    }
+   }
+  },
+  {
+   "name": "TypeScript Tools",
+   "slug": "typescript-tools",
+   "tools": {
+    "ts-node": {
+     "description": "TypeScript execution and REPL for Node.js",
+     "url": "https://typestrong.org/ts-node/",
+     "execs": [
+      "ts-node",
+      "ts-node-esm",
+      "ts-node-script",
+      "ts-node-transpile-only"
+     ],
+     "version": "10.9.2",
+     "last_release": "2023-12-08",
+     "metrics": {
+      "first_release": "2015-09-18",
+      "downloads": 257769954,
+      "license": "MIT",
+      "stars": 13116,
+      "contributors": 109,
+      "open_prs": 40,
+      "labels": [
+       "Quiet"
+      ]
+     }
+    },
+    "tsx": {
+     "description": "Run TypeScript and ESM files directly — drop-in node replacement",
+     "url": "https://tsx.is/",
+     "execs": [
+      "tsx"
+     ],
+     "version": "4.23.16",
+     "last_release": "2026-12-12",
+     "metrics": {
+      "first_release": "2015-08-20",
+      "downloads": 640213751,
+      "license": "MIT",
+      "stars": 12288,
+      "contributors": 59,
+      "open_prs": 49,
+      "labels": []
+     }
+    },
+    "typescript": {
+     "description": "TypeScript language compiler",
+     "url": "https://www.typescriptlang.org/",
+     "execs": [
+      "tsc"
+     ],
+     "examples": [
+      {
+       "cmd": "bunx --package typescript tsc --init",
+       "description": "Generate a tsconfig.json in the current directory"
+      }
+     ],
+     "version": "7.1.2",
+     "last_release": "2026-12-17",
+     "metrics": {
+      "first_release": "2012-10-01",
+      "downloads": 1983374346,
+      "license": "Apache-2.0",
+      "stars": 112180,
+      "contributors": 1115,
+      "open_prs": 364,
+      "labels": []
+     }
+    }
+   }
+  },
+  {
+   "name": "Performance & Monitoring",
+   "slug": "performance-and-monitoring",
+   "tools": {
+    "clinic": {
+     "description": "Diagnose Node.js performance issues with flame graphs and heap analysis",
+     "url": "https://clinicjs.org/",
+     "execs": [
+      "clinic"
+     ],
+     "version": "13.0.0",
+     "last_release": "2023-06-28",
+     "metrics": {
+      "first_release": "2017-07-31",
+      "downloads": 268893,
+      "license": "MIT",
+      "stars": 5943,
+      "contributors": 39,
+      "open_prs": 5,
+      "labels": [
+       "Quiet"
+      ]
+     }
+    },
+    "lighthouse": {
+     "description": "Automated tool for improving quality of web pages",
+     "url": "https://developer.chrome.com/docs/lighthouse/overview",
+     "execs": [
+      "lighthouse",
+      "chrome-debug",
+      "smokehouse"
+     ],
+     "examples": [
+      {
+       "cmd": "bunx lighthouse https://example.com --view",
+       "description": "Run an audit on a URL and open the report in the browser"
+      }
+     ],
+     "version": "13.9.1",
+     "last_release": "2026-12-19",
+     "metrics": {
+      "first_release": "2012-03-28",
+      "downloads": 36129551,
+      "license": "Apache-2.0",
+      "stars": 31416,
+      "contributors": 418,
+      "open_prs": 48,
+      "labels": []
+     }
+    },
+    "size-limit": {
+     "description": "Keep your JavaScript and CSS bundle size small",
+     "url": "https://github.com/ai/size-limit",
+     "execs": [
+      "size-limit"
+     ],
+     "version": "14.3.0",
+     "last_release": "2026-10-22",
+     "metrics": {
+      "first_release": "2017-06-26",
+      "downloads": 9715178,
+      "license": "MIT",
+      "stars": 7061,
+      "contributors": 106,
+      "open_prs": 2,
+      "labels": []
+     }
+    },
+    "webpack-bundle-analyzer": {
+     "description": "Visualize the size of webpack output files with an interactive treemap",
+     "url": "https://github.com/webpack-contrib/webpack-bundle-analyzer",
+     "execs": [
+      "webpack-bundle-analyzer"
+     ],
+     "version": "5.4.3",
+     "last_release": "2026-11-15",
+     "metrics": {
+      "first_release": "2016-10-21",
+      "downloads": 66694105,
+      "license": "MIT",
+      "stars": 12655,
+      "contributors": 96,
+      "open_prs": 10,
+      "labels": []
+     }
+    }
+   }
+  },
+  {
+   "name": "Utilities",
+   "slug": "utilities",
+   "tools": {
+    "http-server": {
+     "description": "Simple, zero-configuration command-line HTTP server",
+     "url": "https://github.com/http-party/http-server",
+     "execs": [
+      "http-server"
+     ],
+     "version": "14.1.1",
+     "last_release": "2022-05-31",
+     "metrics": {
+      "first_release": "2011-06-17",
+      "downloads": 37581439,
+      "license": "MIT",
+      "stars": 14244,
+      "contributors": 120,
+      "open_prs": 36,
+      "labels": [
+       "Quiet"
+      ]
+     }
+    },
+    "kill-port": {
+     "description": "Kill the process bound to a given port",
+     "url": "https://github.com/tiaanduplessis/kill-port",
+     "execs": [
+      "kill-port"
+     ],
+     "examples": [
+      {
+       "cmd": "bunx kill-port 3000",
+       "description": "Kill whatever process is listening on port 3000"
+      }
+     ],
+     "version": "2.0.1",
+     "last_release": "2022-06-21",
+     "metrics": {
+      "first_release": "2017-04-08",
+      "downloads": 11642864,
+      "license": "MIT",
+      "stars": 573,
+      "contributors": 12,
+      "open_prs": 6,
+      "labels": [
+       "Quiet"
+      ]
+     }
+    },
+    "localtunnel": {
+     "description": "Expose your localhost to the world for easy testing and sharing",
+     "url": "https://theboroer.github.io/localtunnel-www/",
+     "execs": [
+      "lt"
+     ],
+     "version": "2.0.2",
+     "last_release": "2021-09-18",
+     "metrics": {
+      "first_release": "2012-06-18",
+      "downloads": 3118243,
+      "license": "MIT",
+      "stars": 22507,
+      "contributors": 36,
+      "open_prs": 17,
+      "labels": [
+       "Quiet"
+      ]
+     }
+    },
+    "npkg": {
+     "description": "Legacy installer generator for Node.js applications; requires tar, Java, and Python to build installers, and Java to run them",
+     "url": "https://github.com/wearefractal/npkg",
+     "execs": [
+      "npkg"
+     ],
+     "version": "0.0.6",
+     "last_release": "2011-10-04",
+     "examples": [
+      {
+       "cmd": "bunx npkg ./my-app ./installers",
+       "description": "Generate installers from an application directory containing package.json; legacy tool, current-platform compatibility is unverified"
+      }
+     ],
+     "metrics": {
+      "first_release": "2011-10-04",
+      "downloads": 70,
+      "license": "MIT",
+      "stars": 53,
+      "contributors": 1,
+      "open_prs": 0,
+      "labels": [
+       "Quiet"
+      ]
+     }
+    },
+    "serve": {
+     "description": "Static file serving and directory listing",
+     "url": "https://github.com/vercel/serve",
+     "execs": [
+      "serve"
+     ],
+     "examples": [
+      {
+       "cmd": "bunx serve ./dist",
+       "description": "Serve the contents of a build directory over HTTP"
+      }
+     ],
+     "version": "14.2.8",
+     "last_release": "2026-11-13",
+     "metrics": {
+      "first_release": "2011-06-25",
+      "downloads": 21173619,
+      "license": "MIT",
+      "stars": 9922,
+      "contributors": 96,
+      "open_prs": 25,
+      "labels": []
+     }
+    }
+   }
+  },
+  {
+   "name": "Version Control & Git",
+   "slug": "version-control-and-git",
+   "tools": {
+    "commitizen": {
+     "description": "Create commits that follow a specified format — interactive CLI",
+     "url": "https://commitizen-tools.github.io/commitizen/",
+     "execs": [
+      "cz",
+      "git-cz",
+      "commitizen"
+     ],
+     "version": "6.1.0",
+     "last_release": "2026-12-11",
+     "metrics": {
+      "first_release": "2015-04-20",
+      "downloads": 9968349,
+      "license": "MIT",
+      "stars": 17503,
+      "contributors": 100,
+      "open_prs": 12,
+      "labels": []
+     }
+    },
+    "husky": {
+     "description": "Modern native Git hooks made easy",
+     "url": "https://typicode.github.io/husky/",
+     "execs": [
+      "husky"
+     ],
+     "version": "9.1.7",
+     "last_release": "2024-11-18",
+     "metrics": {
+      "first_release": "2014-06-09",
+      "downloads": 226939405,
+      "license": "MIT",
+      "stars": 35423,
+      "contributors": 134,
+      "open_prs": 33,
+      "labels": [
+       "Quiet"
+      ]
+     }
+    },
+    "lint-staged": {
+     "description": "Run linters against staged git files",
+     "url": "https://github.com/lint-staged/lint-staged",
+     "execs": [
+      "lint-staged"
+     ],
+     "version": "17.7.1",
+     "last_release": "2026-12-20",
+     "metrics": {
+      "first_release": "2016-01-15",
+      "downloads": 185210937,
+      "license": "MIT",
+      "stars": 14769,
+      "contributors": 169,
+      "open_prs": 2,
+      "labels": []
+     }
+    },
+    "semantic-release": {
+     "description": "Fully automated version management and package publishing",
+     "url": "https://semantic-release.gitbook.io/",
+     "execs": [
+      "semantic-release"
+     ],
+     "version": "26.0.3",
+     "last_release": "2026-12-18",
+     "metrics": {
+      "first_release": "2015-02-02",
+      "downloads": 18827669,
+      "license": "MIT",
+      "stars": 24244,
+      "contributors": 261,
+      "open_prs": 74,
+      "labels": []
+     }
+    }
+   }
+  },
+  {
+   "name": "Miscellaneous",
+   "slug": "miscellaneous",
+   "tools": {
+    "cowsay": {
+     "description": "Configurable talking cow (and other characters) for the terminal",
+     "url": "https://github.com/piuccio/cowsay",
+     "execs": [
+      "cowsay",
+      "cowthink"
+     ],
+     "examples": [
+      {
+       "cmd": "bunx cowsay Hello from bunx",
+       "description": "Print a cow saying a message"
+      }
+     ],
+     "version": "1.6.0",
+     "last_release": "2024-01-26",
+     "metrics": {
+      "first_release": "2012-11-22",
+      "downloads": 1551022,
+      "license": "MIT",
+      "stars": 1325,
+      "contributors": 27,
+      "open_prs": 6,
+      "labels": [
+       "Quiet"
+      ]
+     }
+    },
+    "figlet-cli": {
+     "description": "Create large ASCII text banners in the terminal",
+     "url": "https://github.com/patorjk/figlet-cli",
+     "execs": [
+      "figlet"
+     ],
+     "version": "0.3.0",
+     "last_release": "2025-04-12",
+     "metrics": {
+      "first_release": "2014-01-02",
+      "downloads": 11856,
+      "stars": 134,
+      "contributors": 5,
+      "open_prs": 2,
+      "labels": [
+       "Quiet"
+      ]
+     }
+    }
+   }
+  }
+ ]
 }
